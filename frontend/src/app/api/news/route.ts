@@ -220,11 +220,12 @@ export async function GET() {
           const evKeywords = [
             'elektrikli otomobil', 'elektrikli araç', 'elektrikli suv', 'togg', 't10x', 't10f',
             'tesla', 'byd', 'şarj istasyonu', 'trugo', 'zes', 'eşarj', 'astor', 'hibrit',
-            'ioniq', 'volvo ex', 'mg4', 'chery', 'skywell', 'elektromobilite', 'elektrikli',
+            'ioniq', 'volvo ex', 'mg4', 'skywell', 'elektromobilite', 'elektrikli',
           ];
           const nonAutoBlacklist = [
             'süpürge', 'emiş gücü', 'ev temizliğ', 'arçelik', 'dyson', 'telefon', 'iphone',
             'galaxy', 'kulaklık', 'akıllı saat', 'powerbank', 'laptop', 'tablet', 'diş fırçası',
+            'kredi fırsat', 'kampanya ve kredi', 'kampanyalar ve kredi',
           ];
           const combined = `${title} ${descClean}`.toLowerCase();
           if (nonAutoBlacklist.some((b) => combined.includes(b))) continue;

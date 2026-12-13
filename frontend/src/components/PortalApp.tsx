@@ -962,77 +962,104 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
           {/* ======================================================== */}
           <div className="lg:col-span-8 space-y-5 sm:space-y-7 min-w-0">
             {/* FEATURED EDITORIAL HERO SLIDER (ANA SAYFA & EV GÜNDEM) */}
-            {(activeTab === 'tum' || activeTab === 'gundem') && (
-            <div className="relative h-[360px] sm:h-[400px] w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-md group">
+            {(activeTab === 'tum' || activeTab === 'gundem') && (() => {
+              const CURATED_HERO_PHOTOS = [
+                'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1400&q=85',
+                'https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=1400&q=85',
+                'https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=1400&q=85',
+                'https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=1400&q=85',
+                'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1400&q=85',
+                'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1400&q=85',
+              ];
+              const activeSlide = heroSlides[currentSlide];
+              const lowerTitle = (activeSlide?.title || '').toLowerCase();
+              const isCleanPhotoSource =
+                activeSlide?.source === 'Motor1 Türkiye' || activeSlide?.source === 'Otopark.com';
+              const curatedHeroImg = (() => {
+                if (isCleanPhotoSource && activeSlide?.imageUrl) return activeSlide.imageUrl;
+                if (lowerTitle.includes('tesla')) return CURATED_HERO_PHOTOS[1];
+                if (lowerTitle.includes('şarj') || lowerTitle.includes('trugo') || lowerTitle.includes('zes') || lowerTitle.includes('batarya')) {
+                  return CURATED_HERO_PHOTOS[0];
+                }
+                if (lowerTitle.includes('togg') || lowerTitle.includes('suv') || lowerTitle.includes('byd')) {
+                  return CURATED_HERO_PHOTOS[3];
+                }
+                return CURATED_HERO_PHOTOS[currentSlide % CURATED_HERO_PHOTOS.length];
+              })();
+
+              return (
+            <div className="relative h-[360px] sm:h-[420px] w-full overflow-hidden rounded-2xl border border-slate-200 bg-slate-900 shadow-md group">
               <img
-                src={heroSlides[currentSlide]?.imageUrl}
-                alt={heroSlides[currentSlide]?.title}
+                src={curatedHeroImg}
+                alt={activeSlide?.title}
                 referrerPolicy="no-referrer"
                 onError={(e) => {
                   const target = e.currentTarget;
                   if (!target.dataset.fallback) {
                     target.dataset.fallback = '1';
-                    target.src = 'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=1200&q=80';
+                    target.src = CURATED_HERO_PHOTOS[currentSlide % CURATED_HERO_PHOTOS.length];
                   }
                 }}
-                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/65 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/60 to-slate-950/20" />
 
-              {/* Left & Right Arrow Controls (Transparent) */}
-              <button
-                type="button"
-                onClick={() =>
-                  setCurrentSlide((prev) => (prev - 1 + heroSlides.length) % heroSlides.length)
-                }
-                aria-label="Önceki Haber"
-                title="Önceki Haber"
-                className="absolute left-3 top-1/2 -translate-y-1/2 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-white/25 text-white/75 hover:text-white border border-white/15 backdrop-blur-[2px] opacity-40 group-hover:opacity-100 transition-all cursor-pointer"
-              >
-                <ChevronLeft className="h-5 w-5" />
-              </button>
+              {/* Top-Right Clean Arrow Controls (Never overlaps badges or headline) */}
+              <div className="absolute top-4 right-4 z-20 flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setCurrentSlide((prev) => (prev - 1 + heroSlides.length) % heroSlides.length)
+                  }
+                  aria-label="Önceki Haber"
+                  title="Önceki Haber"
+                  className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-900/55 hover:bg-slate-900/85 text-white border border-white/20 backdrop-blur-xs transition-all cursor-pointer"
+                >
+                  <ChevronLeft className="h-4.5 w-4.5" />
+                </button>
 
-              <button
-                type="button"
-                onClick={() =>
-                  setCurrentSlide((prev) => (prev + 1) % heroSlides.length)
-                }
-                aria-label="Sonraki Haber"
-                title="Sonraki Haber"
-                className="absolute right-3 top-1/2 -translate-y-1/2 z-20 flex h-10 w-10 items-center justify-center rounded-full bg-white/10 hover:bg-white/25 text-white/75 hover:text-white border border-white/15 backdrop-blur-[2px] opacity-40 group-hover:opacity-100 transition-all cursor-pointer"
-              >
-                <ChevronRight className="h-5 w-5" />
-              </button>
+                <button
+                  type="button"
+                  onClick={() =>
+                    setCurrentSlide((prev) => (prev + 1) % heroSlides.length)
+                  }
+                  aria-label="Sonraki Haber"
+                  title="Sonraki Haber"
+                  className="flex h-9 w-9 items-center justify-center rounded-full bg-slate-900/55 hover:bg-slate-900/85 text-white border border-white/20 backdrop-blur-xs transition-all cursor-pointer"
+                >
+                  <ChevronRight className="h-4.5 w-4.5" />
+                </button>
+              </div>
 
               {/* Slider Content */}
               <div className="absolute bottom-6 left-6 right-6 z-10 space-y-3">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className={`rounded-md px-2.5 py-1 text-[10px] font-black uppercase tracking-wider ${heroSlides[currentSlide]?.tagBg || 'bg-cyan-600 text-white'}`}>
-                    {heroSlides[currentSlide]?.tag}
+                  <span className={`rounded-md px-2.5 py-1 text-[10px] font-black uppercase tracking-wider ${activeSlide?.tagBg || 'bg-cyan-600 text-white'}`}>
+                    {activeSlide?.tag}
                   </span>
-                  {heroSlides[currentSlide]?.source && (
+                  {activeSlide?.source && (
                     <span className="rounded-md bg-white/15 backdrop-blur-xs px-2 py-0.5 text-[11px] font-bold text-cyan-300 border border-white/15">
-                      {heroSlides[currentSlide].source}
+                      {activeSlide.source}
                     </span>
                   )}
                   <span className="text-xs text-slate-300 font-medium">
-                    {heroSlides[currentSlide]?.date}
+                    {activeSlide?.date}
                   </span>
                 </div>
 
                 <a
-                  href={heroSlides[currentSlide]?.url || '#gundem'}
-                  target={heroSlides[currentSlide]?.url ? '_blank' : undefined}
+                  href={activeSlide?.url || '#gundem'}
+                  target={activeSlide?.url ? '_blank' : undefined}
                   rel="noreferrer"
                   className="block group/title"
                 >
                   <h1 className="text-xl sm:text-2xl md:text-3xl font-black text-white leading-tight drop-shadow-sm group-hover/title:text-cyan-300 transition-colors">
-                    {heroSlides[currentSlide]?.title}
+                    {activeSlide?.title}
                   </h1>
                 </a>
 
                 <p className="text-xs sm:text-sm text-slate-200 line-clamp-2 max-w-2xl font-normal">
-                  {heroSlides[currentSlide]?.description}
+                  {activeSlide?.description}
                 </p>
 
                 {/* Dot navigation + Slide Counter */}
@@ -1055,7 +1082,8 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
                 </div>
               </div>
             </div>
-            )}
+              );
+            })()}
 
             {/* QUICK ACCESS TOOLS GRID (ANA SAYFA ONLY) */}
             {activeTab === 'tum' && (
