@@ -142,7 +142,7 @@ function classifyTag(title: string) {
   if (['satış', 'odmd', 'rekor', 'pazar', 'vergi', 'ötv', 'fiyat'].some((k) => lower.includes(k))) {
     return { tag: 'PAZAR & ANALİZ', tagBg: 'bg-blue-600 text-white' };
   }
-  return { tag: 'EV GÜNDEM', tagBg: 'bg-cyan-600 text-white' };
+  return { tag: 'GÜNDEM', tagBg: 'bg-cyan-600 text-white' };
 }
 
 function formatTurkishDate(pubDateStr: string): { formatted: string; timestamp: number } {

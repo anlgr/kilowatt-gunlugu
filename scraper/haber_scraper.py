@@ -111,7 +111,7 @@ def classify_tag(title: str):
         return "ŞARJ & BATARYA", "bg-emerald-600 text-white"
     if any(k in lower for k in ["satış", "odmd", "rekor", "pazar", "vergi", "ötv", "fiyat"]):
         return "PAZAR & ANALİZ", "bg-blue-600 text-white"
-    return "EV GÜNDEM", "bg-cyan-600 text-white"
+    return "GÜNDEM", "bg-cyan-600 text-white"
 
 
 def parse_pub_date(pub_date_str: str):

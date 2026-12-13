@@ -899,7 +899,7 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
               }`}
             >
               <Newspaper className="h-3.5 w-3.5" />
-              <span>EV Gündem</span>
+              <span>Gündem</span>
             </Link>
 
             <Link
@@ -1748,7 +1748,7 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
                 <div>
                   <div className="flex items-center gap-2">
                     <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
-                      <Flame className="h-5 w-5 text-red-600" /> EV Gündem & Son Haberler
+                      <Flame className="h-5 w-5 text-red-600" /> Gündem & Son Haberler
                     </h2>
                     <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-700 border border-emerald-200">
                       <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-ping" />
@@ -1857,7 +1857,7 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
                     href="/gundem"
                     className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-2.5 text-xs font-bold text-slate-800 shadow-2xs hover:border-cyan-400 hover:text-cyan-700 transition-colors"
                   >
-                    <span>Tüm EV Gündem Haberlerini Gör</span>
+                    <span>Tüm Gündem Haberlerini Gör</span>
                     <ArrowRight className="h-3.5 w-3.5" />
                   </Link>
                 </div>
