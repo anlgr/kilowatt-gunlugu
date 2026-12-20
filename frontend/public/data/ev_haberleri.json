@@ -2,208 +2,110 @@
   "metadata": {
     "source": "8 Canlı Kaynak (ShiftDelete, Motor1, Webtekno, DonanımHaber, Otopark, LOG, Arabam)",
     "is_live": true,
-    "updated_at": "20.12.2026 10:35",
+    "updated_at": "20.12.2026 20:26",
     "total_count": 14
   },
   "hero_slides": [
     {
       "id": 1,
-      "title": "A101 marketler brandalı moped satacak",
-      "description": "24 Aralık A101 Aktüel kataloğu teknoloji ürünleri arasında Volta markasına ait Apec APM2 üç tekerlekli brandalı moped ve elektrikli kamyonet yer alıyor.",
+      "title": "Elektrikli hiper otomobil Rimac Nevera üretimden kalktı: Halefi gelmeyecek",
+      "description": "Elektrikli hiper otomobil pazarının öncü modellerinden Rimac Nevera'nın üretimi sona erdi. Beklenen satış rakamlarına ulaşamayan modelden yalnızca 71 adet üretildi.",
       "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/24-aralik-a101-aktuel-katalogunda-neler-var--214435",
+      "url": "https://www.donanimhaber.com/elektrikli-hiper-otomobil-rimac-nevera-uretimden-kalkti--214428",
       "date": "20 Aralık 2026",
       "read_time": "3 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214435/1200x67524-aralik-a101-aktuel-katalogunda-neler-var.jpg"
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214428/1200x675elektrikli-hiper-otomobil-rimac-nevera-uretimden-kalkti.jpg"
     },
     {
       "id": 2,
-      "title": "Hyundai Ioniq 3, Euro NCAP testlerinden 5 yıldız aldı",
-      "description": "Çarpışma sonrası güvenlikte 94 puan",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/819476/hyundai-ioniq-3-euro-ncap/",
+      "title": "Türkiye'den anti-balistik füze adımı: SİPER Blok-A geliyor",
+      "description": "ROKETSAN, SİPER 2 füzesini kısa süre içinde seri üretime alacak. SİPER Blok-A ile ise sisteme balistik füze engelleme kabiliyetinin kazandırılması hedefleniyor.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/turkiye-den-anti-balistik-fuze-adimi-siper-blok-a-geliyor--214447",
       "date": "20 Aralık 2026",
       "read_time": "4 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/jl84b7/s3/v_op04oc8zw.jpg"
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214447/1200x675turkiye-den-anti-balistik-fuze-adimi-siper-blok-a-geliyor.jpg"
     },
     {
       "id": 3,
-      "title": "DÜNYANIN EN İLGİNÇ MİNİ SUV'U | Renault Twingo'ya sadece 2 yıldız!",
-      "description": "Oto Gündem'de bu hafta sıra dışı elektrikli SUV Microverdi'yi, Euro NCAP'ten 2 yıldız alan Renault Twingo'yu, yeni Hyundai Bayon'u ve Türkiye'nin otomotivdeki geleceğini konuşuyoruz.",
+      "title": "Türkiye'den dünyada bir ilk: Hibrit itkili F1 füzesi",
+      "description": "Türkiye, dünyanın ilk hibrit itkili füze sistemini geliştirdi. Sanayii Başkanı Haluk Görgün, DELTAV'ın F1 adıyla geliştirdiği taktik balistik füzenin uçuş testlerinin ise sürdüğünü bildirdi.",
       "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/dunyanin-en-ilginc-mini-suv-u-microverdi-tanitildi--214414",
-      "date": "19 Aralık 2026",
+      "url": "https://www.donanimhaber.com/turkiye-den-dunyada-bir-ilk-hibrit-itkili-f1-fuzesi--214448",
+      "date": "20 Aralık 2026",
       "read_time": "5 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214414/1200x675dunyanin-en-ilginc-mini-suv-u-microverdi-tanitildi.jpg"
+      "tag": "ŞARJ & BATARYA",
+      "tagBg": "bg-emerald-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214448/1200x675turkiye-den-dunyada-bir-ilk-hibrit-itkili-f1-fuzesi.jpg"
     },
     {
       "id": 4,
-      "title": "925 beygirlik elektrikli Zeekr 8X'in menzili belli oldu",
-      "description": "Çinli Zeekr'in tamamen elektrikli SUV modeli 8X'in batarya ve menzil değerleri ortaya çıktı. 925 beygir güç üreten dev SUV, tek şarjla 765 kilometreye kadar menzil sunacak.",
+      "title": "1.200 dolarlık elektrikli motosiklet VinFast Kinet tanıtıldı: 145 km menzil ve 90 km/s hız",
+      "description": "VinFast, Filipinler'de yeni elektrikli motosikleti Kinet'i satışa sundu. Çift LFP bataryasıyla 145 kilometreye kadar menzil sunan model, 90 km/s maksimum hızı ve akıllı donanımlarıyla dikkat çekiyor.",
       "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/925-beygirlik-elektrikli-zeekr-8x-in-menzili-belli-oldu--214376",
-      "date": "18 Aralık 2026",
+      "url": "https://www.donanimhaber.com/1-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi--214427",
+      "date": "20 Aralık 2026",
       "read_time": "6 dk okuma",
       "tag": "ŞARJ & BATARYA",
       "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214376/1200x675925-beygirlik-elektrikli-zeekr-8x-in-menzili-belli-oldu.jpg"
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214427/1200x6751-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi.jpg"
     }
   ],
   "news_list": [
     {
       "id": 5,
-      "title": "Rimac son Nevera'sını üretti!",
-      "description": "Şirketin geleceği elektrikli hiper otomobillerin çok ötesine uzanıyor.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/819425/rimac-nevera-halef-yok/",
-      "date": "18 Aralık 2026",
+      "title": "BMW iX5'in Çin versiyonu 145,8 kWh batarya ile 921 km menzil sunacak",
+      "description": "BMW'nin Çin pazarı için hazırladığı elektrikli SUV modeli iX5'in batarya özellikleri açıklandı. 725,9 kilogram ağırlığındaki 145,8 kWh batarya paketiyle gelecek araç, 321 km menzil sunacak.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/bmw-ix5-in-cin-versiyonu-145-8-kwh-lik-dev-batarya-ile-gelecek--214425",
+      "date": "20 Aralık 2026",
       "read_time": "3 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/9mWJ0g/s3/rimac-nevera-production-ends.jpg"
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214425/1200x675bmw-ix5-in-cin-versiyonu-145-8-kwh-lik-dev-batarya-ile-gelecek.jpg"
     },
     {
       "id": 6,
-      "title": "BYD, Porsche’yi Kendi Evinde Yendi: Dünyanın En Hızlı Elektrikli Otomobili Belli Oldu!",
-      "description": "BYD Denza Z Racing, Nürburgring pistini 6:50.964'te tamamlayarak Porsche'yi kendi evinde yendi ve yeni elektrikli araç rekorunun sahibi oldu.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/byd-porsche-kendi-evinde-yendi-h230894.html",
-      "date": "18 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/703654/703654-640xauto.jpg"
-    },
-    {
-      "id": 7,
-      "title": "Peugeot, yola çıkabilen 800 bg'lik bir ralli aracı üretebilir",
-      "description": "Peugeot, elektrikli bir hot hatch için sınırları zorluyor.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/819393/peugeot-et16-uretim-planlari/",
-      "date": "18 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/0epgB3/s3/peugeot-e-t16-concept.jpg"
-    },
-    {
-      "id": 8,
-      "title": "Elektrikli BMW M3'ten yeni teaser geldi!",
-      "description": "Monza Kırmızısı da pek yakışmış.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/819353/elektrikli-bmw-m3-yeni-teaser/",
-      "date": "18 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/NG6m0y/s3/bmw-m3-teaser.jpg"
-    },
-    {
-      "id": 9,
-      "title": "BMW iX4 M İlk Kez Görüntülendi: 850 Beygirlik Elektrikli SUV Geliyor!",
-      "description": "Yeni BMW iX4 M casus fotoğraflarıyla görüntülendi.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/bmw-ix4-m-ilk-kez-goruntulendi-h230858.html",
-      "date": "18 Aralık 2026",
-      "read_time": "3 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/703588/703588-640xauto.jpg"
-    },
-    {
-      "id": 10,
-      "title": "Renault ve Geely, elektrikli araçları hibrite dönüştürecek bir motor geliştirdi!",
-      "description": "Horse ortak girişimi, otomobil üreticilerine platformda büyük değişiklikler yapmadan elektrikli araçları hibrite dönüştürme yolu sunuyor.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/819245/horse-f20-evler-hibrit/",
-      "date": "17 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/7Z1gAo/s3/horse-f20.jpg"
-    },
-    {
-      "id": 11,
-      "title": "BYD Denza Z, Porsche'nin Nürburgring rekorunu ele geçirdi!",
-      "description": "Denza Z Racing, Taycan Turbo GT'yi güvenlik odaklı bir takla kafesiyle geride bıraktı.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/819233/denza-zracing-ring-rekor/",
-      "date": "17 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/Mk6AZN/s3/byd-denza-z-sets-nurburgring-record.jpg"
-    },
-    {
-      "id": 12,
-      "title": "Dünyanın En Küçük SUV’si Tanıtıldı: İşte Menzili, Fiyatı ve Özellikleri",
-      "description": "İsviçreli Micro, dünyanın en küçük SUV’si olduğunu iddia ettiği elektrikli otomobili Microverdi’yi tanıttı.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/dunyanin-en-kucuk-suv-microverdi-fiyat-menzil-ozellikler-h230822.html",
-      "date": "17 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/703501/703501-640xauto.jpg"
-    }
-  ],
-  "all_articles": [
-    {
-      "id": 1,
       "title": "A101 marketler brandalı moped satacak",
       "description": "24 Aralık A101 Aktüel kataloğu teknoloji ürünleri arasında Volta markasına ait Apec APM2 üç tekerlekli brandalı moped ve elektrikli kamyonet yer alıyor.",
       "source": "DonanımHaber",
       "url": "https://www.donanimhaber.com/24-aralik-a101-aktuel-katalogunda-neler-var--214435",
       "date": "20 Aralık 2026",
-      "read_time": "3 dk okuma",
+      "read_time": "4 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214435/1200x67524-aralik-a101-aktuel-katalogunda-neler-var.jpg"
     },
     {
-      "id": 2,
+      "id": 7,
       "title": "Hyundai Ioniq 3, Euro NCAP testlerinden 5 yıldız aldı",
       "description": "Çarpışma sonrası güvenlikte 94 puan",
       "source": "Motor1 Türkiye",
       "url": "https://tr.motor1.com/news/819476/hyundai-ioniq-3-euro-ncap/",
       "date": "20 Aralık 2026",
-      "read_time": "4 dk okuma",
+      "read_time": "5 dk okuma",
       "tag": "YENİ MODELLER",
       "tagBg": "bg-amber-600 text-white",
       "imageUrl": "https://cdn.motor1.com/images/mgl/jl84b7/s3/v_op04oc8zw.jpg"
     },
     {
-      "id": 3,
+      "id": 8,
       "title": "DÜNYANIN EN İLGİNÇ MİNİ SUV'U | Renault Twingo'ya sadece 2 yıldız!",
       "description": "Oto Gündem'de bu hafta sıra dışı elektrikli SUV Microverdi'yi, Euro NCAP'ten 2 yıldız alan Renault Twingo'yu, yeni Hyundai Bayon'u ve Türkiye'nin otomotivdeki geleceğini konuşuyoruz.",
       "source": "DonanımHaber",
       "url": "https://www.donanimhaber.com/dunyanin-en-ilginc-mini-suv-u-microverdi-tanitildi--214414",
       "date": "19 Aralık 2026",
-      "read_time": "5 dk okuma",
+      "read_time": "6 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214414/1200x675dunyanin-en-ilginc-mini-suv-u-microverdi-tanitildi.jpg"
     },
     {
-      "id": 4,
-      "title": "925 beygirlik elektrikli Zeekr 8X'in menzili belli oldu",
-      "description": "Çinli Zeekr'in tamamen elektrikli SUV modeli 8X'in batarya ve menzil değerleri ortaya çıktı. 925 beygir güç üreten dev SUV, tek şarjla 765 kilometreye kadar menzil sunacak.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/925-beygirlik-elektrikli-zeekr-8x-in-menzili-belli-oldu--214376",
-      "date": "18 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214376/1200x675925-beygirlik-elektrikli-zeekr-8x-in-menzili-belli-oldu.jpg"
-    },
-    {
-      "id": 5,
+      "id": 9,
       "title": "Rimac son Nevera'sını üretti!",
       "description": "Şirketin geleceği elektrikli hiper otomobillerin çok ötesine uzanıyor.",
       "source": "Motor1 Türkiye",
@@ -215,7 +117,7 @@
       "imageUrl": "https://cdn.motor1.com/images/mgl/9mWJ0g/s3/rimac-nevera-production-ends.jpg"
     },
     {
-      "id": 6,
+      "id": 10,
       "title": "BYD, Porsche’yi Kendi Evinde Yendi: Dünyanın En Hızlı Elektrikli Otomobili Belli Oldu!",
       "description": "BYD Denza Z Racing, Nürburgring pistini 6:50.964'te tamamlayarak Porsche'yi kendi evinde yendi ve yeni elektrikli araç rekorunun sahibi oldu.",
       "source": "Webtekno",
@@ -227,7 +129,7 @@
       "imageUrl": "https://imgrosetta.webtekno.com/file/703654/703654-640xauto.jpg"
     },
     {
-      "id": 7,
+      "id": 11,
       "title": "Peugeot, yola çıkabilen 800 bg'lik bir ralli aracı üretebilir",
       "description": "Peugeot, elektrikli bir hot hatch için sınırları zorluyor.",
       "source": "Motor1 Türkiye",
@@ -239,7 +141,153 @@
       "imageUrl": "https://cdn.motor1.com/images/mgl/0epgB3/s3/peugeot-e-t16-concept.jpg"
     },
     {
+      "id": 12,
+      "title": "Elektrikli BMW M3'ten yeni teaser geldi!",
+      "description": "Monza Kırmızısı da pek yakışmış.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/819353/elektrikli-bmw-m3-yeni-teaser/",
+      "date": "18 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/NG6m0y/s3/bmw-m3-teaser.jpg"
+    }
+  ],
+  "all_articles": [
+    {
+      "id": 1,
+      "title": "Elektrikli hiper otomobil Rimac Nevera üretimden kalktı: Halefi gelmeyecek",
+      "description": "Elektrikli hiper otomobil pazarının öncü modellerinden Rimac Nevera'nın üretimi sona erdi. Beklenen satış rakamlarına ulaşamayan modelden yalnızca 71 adet üretildi.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/elektrikli-hiper-otomobil-rimac-nevera-uretimden-kalkti--214428",
+      "date": "20 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214428/1200x675elektrikli-hiper-otomobil-rimac-nevera-uretimden-kalkti.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Türkiye'den anti-balistik füze adımı: SİPER Blok-A geliyor",
+      "description": "ROKETSAN, SİPER 2 füzesini kısa süre içinde seri üretime alacak. SİPER Blok-A ile ise sisteme balistik füze engelleme kabiliyetinin kazandırılması hedefleniyor.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/turkiye-den-anti-balistik-fuze-adimi-siper-blok-a-geliyor--214447",
+      "date": "20 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214447/1200x675turkiye-den-anti-balistik-fuze-adimi-siper-blok-a-geliyor.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Türkiye'den dünyada bir ilk: Hibrit itkili F1 füzesi",
+      "description": "Türkiye, dünyanın ilk hibrit itkili füze sistemini geliştirdi. Sanayii Başkanı Haluk Görgün, DELTAV'ın F1 adıyla geliştirdiği taktik balistik füzenin uçuş testlerinin ise sürdüğünü bildirdi.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/turkiye-den-dunyada-bir-ilk-hibrit-itkili-f1-fuzesi--214448",
+      "date": "20 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "ŞARJ & BATARYA",
+      "tagBg": "bg-emerald-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214448/1200x675turkiye-den-dunyada-bir-ilk-hibrit-itkili-f1-fuzesi.jpg"
+    },
+    {
+      "id": 4,
+      "title": "1.200 dolarlık elektrikli motosiklet VinFast Kinet tanıtıldı: 145 km menzil ve 90 km/s hız",
+      "description": "VinFast, Filipinler'de yeni elektrikli motosikleti Kinet'i satışa sundu. Çift LFP bataryasıyla 145 kilometreye kadar menzil sunan model, 90 km/s maksimum hızı ve akıllı donanımlarıyla dikkat çekiyor.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/1-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi--214427",
+      "date": "20 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "ŞARJ & BATARYA",
+      "tagBg": "bg-emerald-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214427/1200x6751-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi.jpg"
+    },
+    {
+      "id": 5,
+      "title": "BMW iX5'in Çin versiyonu 145,8 kWh batarya ile 921 km menzil sunacak",
+      "description": "BMW'nin Çin pazarı için hazırladığı elektrikli SUV modeli iX5'in batarya özellikleri açıklandı. 725,9 kilogram ağırlığındaki 145,8 kWh batarya paketiyle gelecek araç, 321 km menzil sunacak.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/bmw-ix5-in-cin-versiyonu-145-8-kwh-lik-dev-batarya-ile-gelecek--214425",
+      "date": "20 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214425/1200x675bmw-ix5-in-cin-versiyonu-145-8-kwh-lik-dev-batarya-ile-gelecek.jpg"
+    },
+    {
+      "id": 6,
+      "title": "A101 marketler brandalı moped satacak",
+      "description": "24 Aralık A101 Aktüel kataloğu teknoloji ürünleri arasında Volta markasına ait Apec APM2 üç tekerlekli brandalı moped ve elektrikli kamyonet yer alıyor.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/24-aralik-a101-aktuel-katalogunda-neler-var--214435",
+      "date": "20 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214435/1200x67524-aralik-a101-aktuel-katalogunda-neler-var.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Hyundai Ioniq 3, Euro NCAP testlerinden 5 yıldız aldı",
+      "description": "Çarpışma sonrası güvenlikte 94 puan",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/819476/hyundai-ioniq-3-euro-ncap/",
+      "date": "20 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/jl84b7/s3/v_op04oc8zw.jpg"
+    },
+    {
       "id": 8,
+      "title": "DÜNYANIN EN İLGİNÇ MİNİ SUV'U | Renault Twingo'ya sadece 2 yıldız!",
+      "description": "Oto Gündem'de bu hafta sıra dışı elektrikli SUV Microverdi'yi, Euro NCAP'ten 2 yıldız alan Renault Twingo'yu, yeni Hyundai Bayon'u ve Türkiye'nin otomotivdeki geleceğini konuşuyoruz.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/dunyanin-en-ilginc-mini-suv-u-microverdi-tanitildi--214414",
+      "date": "19 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214414/1200x675dunyanin-en-ilginc-mini-suv-u-microverdi-tanitildi.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Rimac son Nevera'sını üretti!",
+      "description": "Şirketin geleceği elektrikli hiper otomobillerin çok ötesine uzanıyor.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/819425/rimac-nevera-halef-yok/",
+      "date": "18 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/9mWJ0g/s3/rimac-nevera-production-ends.jpg"
+    },
+    {
+      "id": 10,
+      "title": "BYD, Porsche’yi Kendi Evinde Yendi: Dünyanın En Hızlı Elektrikli Otomobili Belli Oldu!",
+      "description": "BYD Denza Z Racing, Nürburgring pistini 6:50.964'te tamamlayarak Porsche'yi kendi evinde yendi ve yeni elektrikli araç rekorunun sahibi oldu.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/byd-porsche-kendi-evinde-yendi-h230894.html",
+      "date": "18 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/703654/703654-640xauto.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Peugeot, yola çıkabilen 800 bg'lik bir ralli aracı üretebilir",
+      "description": "Peugeot, elektrikli bir hot hatch için sınırları zorluyor.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/819393/peugeot-et16-uretim-planlari/",
+      "date": "18 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/0epgB3/s3/peugeot-e-t16-concept.jpg"
+    },
+    {
+      "id": 12,
       "title": "Elektrikli BMW M3'ten yeni teaser geldi!",
       "description": "Monza Kırmızısı da pek yakışmış.",
       "source": "Motor1 Türkiye",
@@ -251,7 +299,7 @@
       "imageUrl": "https://cdn.motor1.com/images/mgl/NG6m0y/s3/bmw-m3-teaser.jpg"
     },
     {
-      "id": 9,
+      "id": 13,
       "title": "BMW iX4 M İlk Kez Görüntülendi: 850 Beygirlik Elektrikli SUV Geliyor!",
       "description": "Yeni BMW iX4 M casus fotoğraflarıyla görüntülendi.",
       "source": "Webtekno",
@@ -263,7 +311,7 @@
       "imageUrl": "https://imgrosetta.webtekno.com/file/703588/703588-640xauto.jpg"
     },
     {
-      "id": 10,
+      "id": 14,
       "title": "Renault ve Geely, elektrikli araçları hibrite dönüştürecek bir motor geliştirdi!",
       "description": "Horse ortak girişimi, otomobil üreticilerine platformda büyük değişiklikler yapmadan elektrikli araçları hibrite dönüştürme yolu sunuyor.",
       "source": "Motor1 Türkiye",
@@ -273,54 +321,6 @@
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
       "imageUrl": "https://cdn.motor1.com/images/mgl/7Z1gAo/s3/horse-f20.jpg"
-    },
-    {
-      "id": 11,
-      "title": "BYD Denza Z, Porsche'nin Nürburgring rekorunu ele geçirdi!",
-      "description": "Denza Z Racing, Taycan Turbo GT'yi güvenlik odaklı bir takla kafesiyle geride bıraktı.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/819233/denza-zracing-ring-rekor/",
-      "date": "17 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/Mk6AZN/s3/byd-denza-z-sets-nurburgring-record.jpg"
-    },
-    {
-      "id": 12,
-      "title": "Dünyanın En Küçük SUV’si Tanıtıldı: İşte Menzili, Fiyatı ve Özellikleri",
-      "description": "İsviçreli Micro, dünyanın en küçük SUV’si olduğunu iddia ettiği elektrikli otomobili Microverdi’yi tanıttı.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/dunyanin-en-kucuk-suv-microverdi-fiyat-menzil-ozellikler-h230822.html",
-      "date": "17 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/703501/703501-640xauto.jpg"
-    },
-    {
-      "id": 13,
-      "title": "Togg hisselerinin Türkiye Varlık Fonu’na pay devir süreci tamamlandı",
-      "description": "Togg hisselerinin Türkiye Varlık Fonu’na pay devir sürecinin resmi olarak tamamlandığı duyuruldu. Bu konuda yapılan resmi açıklamada, “Türkiye Varlık Fonu (TVF) tarafından 3 Kasım 2026 tarihinde duyurulan Pay D...",
-      "source": "LOG Dergisi",
-      "url": "https://www.log.com.tr/togg-hisselerinin-turkiye-varlik-fonuna-pay-devir-sureci-tamamlandi/",
-      "date": "4 Aralık 2026",
-      "read_time": "3 dk okuma",
-      "tag": "TOGG & YERLİ",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.log.com.tr/wp-content/uploads/2025/12/1764567749_Togg_T10F-660x371.jpg"
-    },
-    {
-      "id": 14,
-      "title": "Türkiye’de kasım ayında en çok satılan sıfır elektrikli otomobil modelleri belli oldu",
-      "description": "Otomobil gazetecisi Emre Özpeynirci tarafından yapılan paylaşıma göre Türkiye’de kasım ayında en çok satılan sıfır elektrikli otomobil modelleri şunlar oldu: 1) Togg T10X (4.265 adet) 2) Togg T10F (2.537 adet) ...",
-      "source": "LOG Dergisi",
-      "url": "https://www.log.com.tr/turkiyede-kasim-ayinda-en-cok-satilan-sifir-elektrikli-otomobil-modelleri-belli-oldu/",
-      "date": "2 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.log.com.tr/wp-content/uploads/2025/09/1756876852_T10X-660x371.jpg"
     }
   ]
 }
