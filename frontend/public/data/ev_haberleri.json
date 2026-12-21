@@ -2,160 +2,62 @@
   "metadata": {
     "source": "8 Canlı Kaynak (ShiftDelete, Motor1, Webtekno, DonanımHaber, Otopark, LOG, Arabam)",
     "is_live": true,
-    "updated_at": "21.12.2026 12:34",
+    "updated_at": "21.12.2026 23:27",
     "total_count": 14
   },
   "hero_slides": [
     {
       "id": 1,
-      "title": "Hyundai IONIQ 3 Euro NCAP Test Sonucu Belli Oldu",
-      "description": "Türkiye'de üretilen Hyundai IONIQ 3'ün Euro NCAP'in zorlu 2026 güvenlik test sonucu belli oldu.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/hyundai-ioniq-3-euro-ncap-test-sonucu-h230932.html",
+      "title": "ABD, insansı robot yarışında Çin'i geride bırakabilir",
+      "description": "ABD, gelişmiş yapay zeka modelleri ve milyonlarca robot üretme hedefiyle insansı robot yarışında Çin'in liderliğini tehdit ediyor. Tesla ve Figure AI'ın yatırımları rekabeti kızıştırıyor.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/abd-insansi-robot-yarisinda-cin-i-geride-birakabilir--214488",
       "date": "21 Aralık 2026",
       "read_time": "3 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/658643/658643-640xauto.jpg"
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214488/1200x675abd-insansi-robot-yarisinda-cin-i-geride-birakabilir.jpg"
     },
     {
       "id": 2,
-      "title": "Peugeot E-T16 Üretime Girebilir: 816 Beygirlik Elektrikli Ralli Otomobili",
-      "description": "Peugeot, 816 beygirlik elektrikli E-T16 konseptini seri üretime taşımayı değerlendiriyor.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/peugeot-816-beygirlik-otomobili-seri-uretime-gecirebilir-h230950.html",
+      "title": "Elektrikli Porsche Boxster 23 Şubat'ta tanıtılacak!",
+      "description": "400.000'den fazla benzinli örneğin ardından, elektrik hikayesi başlıyor.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/819601/porsche-boxster-23-subat/",
       "date": "21 Aralık 2026",
       "read_time": "4 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/703861/703861-640xauto.jpg"
+      "imageUrl": "https://cdn.motor1.com/images/mgl/2N9zXn/s3/porsche-718-boxster-ev-prototype-first-drive-review.jpg"
     },
     {
       "id": 3,
-      "title": "BYD'den sürpriz hamle! Formula 1 takımı satın alabilir",
-      "description": "Çinli otomotiv devi BYD'nin 2030 yılında Formula 1'e girmek için Racing Bulls'u satın almayı veya Williams ile motor tedariki konusunda ortaklık kurmayı değerlendirdiği öne sürüldü.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/byd-den-surpriz-hamle-formula-1-takimi-satin-alabilir--214466",
+      "title": "Chery Rely Hi800 Tanıtıldı: 476 Beygirlik Dizel Hibrit Pikap",
+      "description": "Chery Rely Hi800, 2,5 litrelik dizel hibrit motoruyla 476 beygir güç ve 800 Nm tork sunuyor.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/chery-rely-hi800-fiyati-ve-ozellikleri-h230962.html",
       "date": "21 Aralık 2026",
       "read_time": "5 dk okuma",
       "tag": "YENİ MODELLER",
       "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214466/1200x675byd-den-surpriz-hamle-formula-1-takimi-satin-alabilir.jpg"
+      "imageUrl": "https://imgrosetta.webtekno.com/file/703900/703900-640xauto.jpg"
     },
     {
       "id": 4,
-      "title": "İspanya'da elektrikli araç yangını: 255 BYD zarar gördü",
-      "description": "İspanya'nın kuzeyindeki Gijón Limanı'nda şiddetli fırtınanın ardından çıkan yangında 255 BYD marka otomobil zarar gördü. Yaklaşık 70 araç ise dalgaların etkisiyle sürüklenerek birbirine çarptı.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/ispanya-da-elektrikli-arac-yangini-255-byd-zarar-gordu--214454",
+      "title": "Elektrikli BMW M3, çeyrek mili 9,91 saniyede koşuyor!",
+      "description": "100 km/s hıza 3 saniyede ulaşıyor.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/819575/bmw-m3-elektrik-ceyrek-mil/",
       "date": "21 Aralık 2026",
       "read_time": "6 dk okuma",
       "tag": "YENİ MODELLER",
       "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214454/1200x675ispanya-da-elektrikli-arac-yangini-255-byd-zarar-gordu.jpg"
+      "imageUrl": "https://cdn.motor1.com/images/mgl/KbZOeQ/s3/bmw-m3-ev-prototype-first-drive-review.jpg"
     }
   ],
   "news_list": [
     {
       "id": 5,
-      "title": "Chery'den 1.350 km menzilli dizel hibrit pickup",
-      "description": "Çinli Chery, 476 beygir güç ve 800 Nm tork üreten dizel hibrit pickup modeli Rely Hi800'ün yeni detaylarını paylaştı. Araç, tamamen elektrikli modda 135 km yol katedebiliyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/chery-den-1-350-km-menzilli-dizel-hibrit-pickup--214453",
-      "date": "21 Aralık 2026",
-      "read_time": "3 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214453/1200x675chery-den-1-350-km-menzilli-dizel-hibrit-pickup.jpg"
-    },
-    {
-      "id": 6,
-      "title": "BYD ve JLR'ın telif hakları davasında ikinci perde!",
-      "description": "Bu kez de BYD karşı dava açtı.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/819498/byd-jlr-defender-telif/",
-      "date": "21 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/0eg3Rn/s3/byd-ti7-2026.jpg"
-    },
-    {
-      "id": 7,
-      "title": "Elektrikli hiper otomobil Rimac Nevera üretimden kalktı: Halefi gelmeyecek",
-      "description": "Elektrikli hiper otomobil pazarının öncü modellerinden Rimac Nevera'nın üretimi sona erdi. Beklenen satış rakamlarına ulaşamayan modelden yalnızca 71 adet üretildi.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/elektrikli-hiper-otomobil-rimac-nevera-uretimden-kalkti--214428",
-      "date": "20 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214428/1200x675elektrikli-hiper-otomobil-rimac-nevera-uretimden-kalkti.jpg"
-    },
-    {
-      "id": 8,
-      "title": "Türkiye'den anti-balistik füze adımı: SİPER Blok-A geliyor",
-      "description": "ROKETSAN, SİPER 2 füzesini kısa süre içinde seri üretime alacak. SİPER Blok-A ile ise sisteme balistik füze engelleme kabiliyetinin kazandırılması hedefleniyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/turkiye-den-anti-balistik-fuze-adimi-siper-blok-a-geliyor--214447",
-      "date": "20 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214447/1200x675turkiye-den-anti-balistik-fuze-adimi-siper-blok-a-geliyor.jpg"
-    },
-    {
-      "id": 9,
-      "title": "Türkiye'den dünyada bir ilk: Hibrit itkili F1 füzesi",
-      "description": "Türkiye, dünyanın ilk hibrit itkili füze sistemini geliştirdi. Sanayii Başkanı Haluk Görgün, DELTAV'ın F1 adıyla geliştirdiği taktik balistik füzenin uçuş testlerinin ise sürdüğünü bildirdi.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/turkiye-den-dunyada-bir-ilk-hibrit-itkili-f1-fuzesi--214448",
-      "date": "20 Aralık 2026",
-      "read_time": "3 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214448/1200x675turkiye-den-dunyada-bir-ilk-hibrit-itkili-f1-fuzesi.jpg"
-    },
-    {
-      "id": 10,
-      "title": "1.200 dolarlık elektrikli motosiklet VinFast Kinet tanıtıldı: 145 km menzil ve 90 km/s hız",
-      "description": "VinFast, Filipinler'de yeni elektrikli motosikleti Kinet'i satışa sundu. Çift LFP bataryasıyla 145 kilometreye kadar menzil sunan model, 90 km/s maksimum hızı ve akıllı donanımlarıyla dikkat çekiyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/1-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi--214427",
-      "date": "20 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214427/1200x6751-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi.jpg"
-    },
-    {
-      "id": 11,
-      "title": "BMW iX5'in Çin versiyonu 145,8 kWh batarya ile 921 km menzil sunacak",
-      "description": "BMW'nin Çin pazarı için hazırladığı elektrikli SUV modeli iX5'in batarya özellikleri açıklandı. 725,9 kilogram ağırlığındaki 145,8 kWh batarya paketiyle gelecek araç, 321 km menzil sunacak.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/bmw-ix5-in-cin-versiyonu-145-8-kwh-lik-dev-batarya-ile-gelecek--214425",
-      "date": "20 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214425/1200x675bmw-ix5-in-cin-versiyonu-145-8-kwh-lik-dev-batarya-ile-gelecek.jpg"
-    },
-    {
-      "id": 12,
-      "title": "A101 marketler brandalı moped satacak",
-      "description": "24 Aralık A101 Aktüel kataloğu teknoloji ürünleri arasında Volta markasına ait Apec APM2 üç tekerlekli brandalı moped ve elektrikli kamyonet yer alıyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/24-aralik-a101-aktuel-katalogunda-neler-var--214435",
-      "date": "20 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214435/1200x67524-aralik-a101-aktuel-katalogunda-neler-var.jpg"
-    }
-  ],
-  "all_articles": [
-    {
-      "id": 1,
       "title": "Hyundai IONIQ 3 Euro NCAP Test Sonucu Belli Oldu",
       "description": "Türkiye'de üretilen Hyundai IONIQ 3'ün Euro NCAP'in zorlu 2026 güvenlik test sonucu belli oldu.",
       "source": "Webtekno",
@@ -167,7 +69,7 @@
       "imageUrl": "https://imgrosetta.webtekno.com/file/658643/658643-640xauto.jpg"
     },
     {
-      "id": 2,
+      "id": 6,
       "title": "Peugeot E-T16 Üretime Girebilir: 816 Beygirlik Elektrikli Ralli Otomobili",
       "description": "Peugeot, 816 beygirlik elektrikli E-T16 konseptini seri üretime taşımayı değerlendiriyor.",
       "source": "Webtekno",
@@ -179,7 +81,7 @@
       "imageUrl": "https://imgrosetta.webtekno.com/file/703861/703861-640xauto.jpg"
     },
     {
-      "id": 3,
+      "id": 7,
       "title": "BYD'den sürpriz hamle! Formula 1 takımı satın alabilir",
       "description": "Çinli otomotiv devi BYD'nin 2030 yılında Formula 1'e girmek için Racing Bulls'u satın almayı veya Williams ile motor tedariki konusunda ortaklık kurmayı değerlendirdiği öne sürüldü.",
       "source": "DonanımHaber",
@@ -191,7 +93,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214466/1200x675byd-den-surpriz-hamle-formula-1-takimi-satin-alabilir.jpg"
     },
     {
-      "id": 4,
+      "id": 8,
       "title": "İspanya'da elektrikli araç yangını: 255 BYD zarar gördü",
       "description": "İspanya'nın kuzeyindeki Gijón Limanı'nda şiddetli fırtınanın ardından çıkan yangında 255 BYD marka otomobil zarar gördü. Yaklaşık 70 araç ise dalgaların etkisiyle sürüklenerek birbirine çarptı.",
       "source": "DonanımHaber",
@@ -203,7 +105,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214454/1200x675ispanya-da-elektrikli-arac-yangini-255-byd-zarar-gordu.jpg"
     },
     {
-      "id": 5,
+      "id": 9,
       "title": "Chery'den 1.350 km menzilli dizel hibrit pickup",
       "description": "Çinli Chery, 476 beygir güç ve 800 Nm tork üreten dizel hibrit pickup modeli Rely Hi800'ün yeni detaylarını paylaştı. Araç, tamamen elektrikli modda 135 km yol katedebiliyor.",
       "source": "DonanımHaber",
@@ -215,7 +117,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214453/1200x675chery-den-1-350-km-menzilli-dizel-hibrit-pickup.jpg"
     },
     {
-      "id": 6,
+      "id": 10,
       "title": "BYD ve JLR'ın telif hakları davasında ikinci perde!",
       "description": "Bu kez de BYD karşı dava açtı.",
       "source": "Motor1 Türkiye",
@@ -227,7 +129,7 @@
       "imageUrl": "https://cdn.motor1.com/images/mgl/0eg3Rn/s3/byd-ti7-2026.jpg"
     },
     {
-      "id": 7,
+      "id": 11,
       "title": "Elektrikli hiper otomobil Rimac Nevera üretimden kalktı: Halefi gelmeyecek",
       "description": "Elektrikli hiper otomobil pazarının öncü modellerinden Rimac Nevera'nın üretimi sona erdi. Beklenen satış rakamlarına ulaşamayan modelden yalnızca 71 adet üretildi.",
       "source": "DonanımHaber",
@@ -239,7 +141,153 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214428/1200x675elektrikli-hiper-otomobil-rimac-nevera-uretimden-kalkti.jpg"
     },
     {
+      "id": 12,
+      "title": "Türkiye'den anti-balistik füze adımı: SİPER Blok-A geliyor",
+      "description": "ROKETSAN, SİPER 2 füzesini kısa süre içinde seri üretime alacak. SİPER Blok-A ile ise sisteme balistik füze engelleme kabiliyetinin kazandırılması hedefleniyor.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/turkiye-den-anti-balistik-fuze-adimi-siper-blok-a-geliyor--214447",
+      "date": "20 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214447/1200x675turkiye-den-anti-balistik-fuze-adimi-siper-blok-a-geliyor.jpg"
+    }
+  ],
+  "all_articles": [
+    {
+      "id": 1,
+      "title": "ABD, insansı robot yarışında Çin'i geride bırakabilir",
+      "description": "ABD, gelişmiş yapay zeka modelleri ve milyonlarca robot üretme hedefiyle insansı robot yarışında Çin'in liderliğini tehdit ediyor. Tesla ve Figure AI'ın yatırımları rekabeti kızıştırıyor.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/abd-insansi-robot-yarisinda-cin-i-geride-birakabilir--214488",
+      "date": "21 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214488/1200x675abd-insansi-robot-yarisinda-cin-i-geride-birakabilir.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Elektrikli Porsche Boxster 23 Şubat'ta tanıtılacak!",
+      "description": "400.000'den fazla benzinli örneğin ardından, elektrik hikayesi başlıyor.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/819601/porsche-boxster-23-subat/",
+      "date": "21 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/2N9zXn/s3/porsche-718-boxster-ev-prototype-first-drive-review.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Chery Rely Hi800 Tanıtıldı: 476 Beygirlik Dizel Hibrit Pikap",
+      "description": "Chery Rely Hi800, 2,5 litrelik dizel hibrit motoruyla 476 beygir güç ve 800 Nm tork sunuyor.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/chery-rely-hi800-fiyati-ve-ozellikleri-h230962.html",
+      "date": "21 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/703900/703900-640xauto.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Elektrikli BMW M3, çeyrek mili 9,91 saniyede koşuyor!",
+      "description": "100 km/s hıza 3 saniyede ulaşıyor.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/819575/bmw-m3-elektrik-ceyrek-mil/",
+      "date": "21 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/KbZOeQ/s3/bmw-m3-ev-prototype-first-drive-review.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Hyundai IONIQ 3 Euro NCAP Test Sonucu Belli Oldu",
+      "description": "Türkiye'de üretilen Hyundai IONIQ 3'ün Euro NCAP'in zorlu 2026 güvenlik test sonucu belli oldu.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/hyundai-ioniq-3-euro-ncap-test-sonucu-h230932.html",
+      "date": "21 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/658643/658643-640xauto.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Peugeot E-T16 Üretime Girebilir: 816 Beygirlik Elektrikli Ralli Otomobili",
+      "description": "Peugeot, 816 beygirlik elektrikli E-T16 konseptini seri üretime taşımayı değerlendiriyor.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/peugeot-816-beygirlik-otomobili-seri-uretime-gecirebilir-h230950.html",
+      "date": "21 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/703861/703861-640xauto.jpg"
+    },
+    {
+      "id": 7,
+      "title": "BYD'den sürpriz hamle! Formula 1 takımı satın alabilir",
+      "description": "Çinli otomotiv devi BYD'nin 2030 yılında Formula 1'e girmek için Racing Bulls'u satın almayı veya Williams ile motor tedariki konusunda ortaklık kurmayı değerlendirdiği öne sürüldü.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/byd-den-surpriz-hamle-formula-1-takimi-satin-alabilir--214466",
+      "date": "21 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214466/1200x675byd-den-surpriz-hamle-formula-1-takimi-satin-alabilir.jpg"
+    },
+    {
       "id": 8,
+      "title": "İspanya'da elektrikli araç yangını: 255 BYD zarar gördü",
+      "description": "İspanya'nın kuzeyindeki Gijón Limanı'nda şiddetli fırtınanın ardından çıkan yangında 255 BYD marka otomobil zarar gördü. Yaklaşık 70 araç ise dalgaların etkisiyle sürüklenerek birbirine çarptı.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/ispanya-da-elektrikli-arac-yangini-255-byd-zarar-gordu--214454",
+      "date": "21 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214454/1200x675ispanya-da-elektrikli-arac-yangini-255-byd-zarar-gordu.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Chery'den 1.350 km menzilli dizel hibrit pickup",
+      "description": "Çinli Chery, 476 beygir güç ve 800 Nm tork üreten dizel hibrit pickup modeli Rely Hi800'ün yeni detaylarını paylaştı. Araç, tamamen elektrikli modda 135 km yol katedebiliyor.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/chery-den-1-350-km-menzilli-dizel-hibrit-pickup--214453",
+      "date": "21 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214453/1200x675chery-den-1-350-km-menzilli-dizel-hibrit-pickup.jpg"
+    },
+    {
+      "id": 10,
+      "title": "BYD ve JLR'ın telif hakları davasında ikinci perde!",
+      "description": "Bu kez de BYD karşı dava açtı.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/819498/byd-jlr-defender-telif/",
+      "date": "21 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/0eg3Rn/s3/byd-ti7-2026.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Elektrikli hiper otomobil Rimac Nevera üretimden kalktı: Halefi gelmeyecek",
+      "description": "Elektrikli hiper otomobil pazarının öncü modellerinden Rimac Nevera'nın üretimi sona erdi. Beklenen satış rakamlarına ulaşamayan modelden yalnızca 71 adet üretildi.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/elektrikli-hiper-otomobil-rimac-nevera-uretimden-kalkti--214428",
+      "date": "20 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214428/1200x675elektrikli-hiper-otomobil-rimac-nevera-uretimden-kalkti.jpg"
+    },
+    {
+      "id": 12,
       "title": "Türkiye'den anti-balistik füze adımı: SİPER Blok-A geliyor",
       "description": "ROKETSAN, SİPER 2 füzesini kısa süre içinde seri üretime alacak. SİPER Blok-A ile ise sisteme balistik füze engelleme kabiliyetinin kazandırılması hedefleniyor.",
       "source": "DonanımHaber",
@@ -251,7 +299,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214447/1200x675turkiye-den-anti-balistik-fuze-adimi-siper-blok-a-geliyor.jpg"
     },
     {
-      "id": 9,
+      "id": 13,
       "title": "Türkiye'den dünyada bir ilk: Hibrit itkili F1 füzesi",
       "description": "Türkiye, dünyanın ilk hibrit itkili füze sistemini geliştirdi. Sanayii Başkanı Haluk Görgün, DELTAV'ın F1 adıyla geliştirdiği taktik balistik füzenin uçuş testlerinin ise sürdüğünü bildirdi.",
       "source": "DonanımHaber",
@@ -263,64 +311,16 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214448/1200x675turkiye-den-dunyada-bir-ilk-hibrit-itkili-f1-fuzesi.jpg"
     },
     {
-      "id": 10,
-      "title": "1.200 dolarlık elektrikli motosiklet VinFast Kinet tanıtıldı: 145 km menzil ve 90 km/s hız",
-      "description": "VinFast, Filipinler'de yeni elektrikli motosikleti Kinet'i satışa sundu. Çift LFP bataryasıyla 145 kilometreye kadar menzil sunan model, 90 km/s maksimum hızı ve akıllı donanımlarıyla dikkat çekiyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/1-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi--214427",
-      "date": "20 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214427/1200x6751-200-dolarlik-elektrikli-motosiklet-vinfast-kinet-tanitildi.jpg"
-    },
-    {
-      "id": 11,
-      "title": "BMW iX5'in Çin versiyonu 145,8 kWh batarya ile 921 km menzil sunacak",
-      "description": "BMW'nin Çin pazarı için hazırladığı elektrikli SUV modeli iX5'in batarya özellikleri açıklandı. 725,9 kilogram ağırlığındaki 145,8 kWh batarya paketiyle gelecek araç, 321 km menzil sunacak.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/bmw-ix5-in-cin-versiyonu-145-8-kwh-lik-dev-batarya-ile-gelecek--214425",
-      "date": "20 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214425/1200x675bmw-ix5-in-cin-versiyonu-145-8-kwh-lik-dev-batarya-ile-gelecek.jpg"
-    },
-    {
-      "id": 12,
-      "title": "A101 marketler brandalı moped satacak",
-      "description": "24 Aralık A101 Aktüel kataloğu teknoloji ürünleri arasında Volta markasına ait Apec APM2 üç tekerlekli brandalı moped ve elektrikli kamyonet yer alıyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/24-aralik-a101-aktuel-katalogunda-neler-var--214435",
-      "date": "20 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214435/1200x67524-aralik-a101-aktuel-katalogunda-neler-var.jpg"
-    },
-    {
-      "id": 13,
+      "id": 14,
       "title": "Hyundai Ioniq 3, Euro NCAP testlerinden 5 yıldız aldı",
       "description": "Çarpışma sonrası güvenlikte 94 puan",
       "source": "Motor1 Türkiye",
       "url": "https://tr.motor1.com/news/819476/hyundai-ioniq-3-euro-ncap/",
       "date": "20 Aralık 2026",
-      "read_time": "3 dk okuma",
+      "read_time": "4 dk okuma",
       "tag": "YENİ MODELLER",
       "tagBg": "bg-amber-600 text-white",
       "imageUrl": "https://cdn.motor1.com/images/mgl/jl84b7/s3/v_op04oc8zw.jpg"
-    },
-    {
-      "id": 14,
-      "title": "Rimac son Nevera'sını üretti!",
-      "description": "Şirketin geleceği elektrikli hiper otomobillerin çok ötesine uzanıyor.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/819425/rimac-nevera-halef-yok/",
-      "date": "18 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/9mWJ0g/s3/rimac-nevera-production-ends.jpg"
     }
   ]
 }
