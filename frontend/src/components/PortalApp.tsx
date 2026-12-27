@@ -1803,7 +1803,7 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
                     className="rounded-2xl border border-slate-200 bg-white overflow-hidden group hover:shadow-md transition-shadow flex flex-col justify-between"
                   >
                     <div>
-                      <div className="h-44 w-full overflow-hidden relative">
+                      <div className="aspect-video w-full overflow-hidden relative bg-slate-950">
                         <img
                           src={article.imageUrl}
                           alt={article.title}
@@ -1823,7 +1823,7 @@ export default function PortalApp({ initialTab = 'tum' }: { initialTab?: PortalT
                               target.src = fallbacks[article.id % fallbacks.length];
                             }
                           }}
-                          className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          className="h-full w-full object-contain group-hover:scale-105 transition-transform duration-500"
                         />
                         <span className={`absolute top-3 left-3 rounded-md px-2 py-0.5 text-[10px] font-bold uppercase ${article.tagBg || 'bg-cyan-600 text-white'}`}>
                           {article.tag}
