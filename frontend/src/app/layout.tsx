@@ -67,6 +67,7 @@ export default function RootLayout({
       sameAs: [
         "https://www.instagram.com/kilowatt_gunlugu/",
         "https://www.tiktok.com/@kilowattgunlugu",
+        "https://www.youtube.com/@kilowattgunlugu",
       ],
       description:
         "Kilowatt Günlüğü: Türkiye'deki elektrikli araçların gerçek menzil verileri, ZES, Trugo, Eşarj, Astor güncel kWh tarifeleri ve 81 il uzun yol şarj rota planlayıcısı.",
@@ -89,7 +90,7 @@ export default function RootLayout({
           name: "2026 güncel elektrikli araç şarj fiyatları (ZES, Trugo, Eşarj, Astor) ne kadar?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "2026 güncel tarifelerine göre AC şarj ortalama 9.89–9.99 TL/kWh, DC hızlı şarj ise Astor Şarj'da 13.99 TL/kWh, Eşarj'da 13.50–14.90 TL/kWh, Trugo'da 12.99–14.98 TL/kWh ve ZES'te 12.99–16.49 TL/kWh seviyesindedir. Evde gece tarifesi vergiler dahil yaklaşık 3.26 TL/kWh'dir.",
+            text: "2026 güncel tarifelerine göre AC şarj ortalama 9.89–10.99 TL/kWh, DC hızlı şarj ise Astor Şarj'da 10.90 TL/kWh, Eşarj'da 13.50–14.90 TL/kWh, Trugo'da 12.99–14.98 TL/kWh ve ZES'te 12.99–16.49 TL/kWh seviyesindedir. Evde gece tarifesi vergiler dahil yaklaşık 3.26 TL/kWh'dir.",
           },
         },
       ],
