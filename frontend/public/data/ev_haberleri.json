@@ -2,160 +2,62 @@
   "metadata": {
     "source": "8 Canlı Kaynak (ShiftDelete, Motor1, Webtekno, DonanımHaber, Otopark, LOG, Arabam)",
     "is_live": true,
-    "updated_at": "27.12.2026 21:14",
+    "updated_at": "28.12.2026 13:54",
     "total_count": 14
   },
   "hero_slides": [
     {
       "id": 1,
-      "title": "Togg'un ardından yeni yerli otomobil yollara çıktı: İşte ilk görüntüler",
-      "description": "HABAŞ'ın yerli otomobili, Gebze sokaklarında kamuflajlı şekilde test sürüşü yaparken görüntülendi. Araç BMW, Ferrari ve Fiat gibi markalarla çalışan ünlü tasarımcı Frank Stephenson'ın imzasını taşıyor",
+      "title": "İkinci elde fiyatı en çok artan ve düşen otomobiller açıklandı",
+      "description": "Türkiye'de 382 bin ikinci el otomobil satışının incelendiği araştırmada fiyatı en çok artan otomobil Tesla Model Y olurken en fazla fiyat düşüşü Skoda Superb'de görüldü.",
       "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/togg-un-ardindan-yeni-yerli-otomobil-yollara-cikti-ilk-goruntuler--214719",
-      "date": "27 Aralık 2026",
+      "url": "https://www.donanimhaber.com/ikinci-elde-fiyati-en-cok-artan-ve-dusen-otomobiller-aciklandi--214758",
+      "date": "28 Aralık 2026",
       "read_time": "3 dk okuma",
-      "tag": "TOGG & YERLİ",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214719/1200x675togg-un-ardindan-yeni-yerli-otomobil-yollara-cikti-ilk-goruntuler.jpg"
+      "tag": "PAZAR & ANALİZ",
+      "tagBg": "bg-blue-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214758/1200x675ikinci-elde-fiyati-en-cok-artan-ve-dusen-otomobiller-aciklandi.jpg"
     },
     {
       "id": 2,
-      "title": "Ford, 2027 yılı için neler planlıyor?",
-      "description": "Bronco'nun hibrit motorlarla Avrupa'ya gelmesi planlanıyor.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/820102/ford-2027-planlar/",
-      "date": "27 Aralık 2026",
+      "title": "Toyota'nın efsanevi modeli geri dönüyor",
+      "description": "Toyota'nın efsanevi minivanı Previa yeniden yollara çıkabilir. GAC Toyota'nın paylaştığı tanıtım görseli, elektrikli ve hibrit motor seçenekleriyle gelecek yeni modelin ipuçlarını verdi.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/toyota-nin-ikonik-araci-geri-donuyor-h231271.html",
+      "date": "28 Aralık 2026",
       "read_time": "4 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/lE4Be6/s3/novita-ford-2027.jpg"
+      "imageUrl": "https://imgrosetta.webtekno.com/file/704710/704710-640xauto.jpg"
     },
     {
       "id": 3,
-      "title": "Yeni ucuz elektrikli Volkswagen ID. Up ortaya çıktı: Kamuflajsız görüntülendi",
-      "description": "Volkswagen'in uygun fiyatla satışa sunmayı planladığı yeni elektrikli şehir otomobili ID. Up kameralara yakalandı. Model, markanın Avrupa pazarındaki giriş seviyesi elektrikli otomobili olacak.",
+      "title": "Yerli elektrikli mobilite markası Karea’dan Sakarya’ya ikinci fabrika yatırımı",
+      "description": "İlk 9 ayında 500 adetlik satış rakamını aşan Karea, 2027 yılında satışlarını en az 4 katına çıkarma hedefini Sakarya’da gerçekleştirdiği ikinci fabrika yatırımıyla destekleyecek.",
       "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/yeni-ucuz-elektrikli-volkswagen-id-up-ortaya-cikti--214718",
-      "date": "27 Aralık 2026",
+      "url": "https://www.donanimhaber.com/yerli-mobilite-markasi-karea-dan-ikinci-fabrika-yatirimi--214735",
+      "date": "28 Aralık 2026",
       "read_time": "5 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214718/1200x675yeni-ucuz-elektrikli-volkswagen-id-up-ortaya-cikti.jpg"
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214735/1200x675yerli-mobilite-markasi-karea-dan-ikinci-fabrika-yatirimi.jpg"
     },
     {
       "id": 4,
-      "title": "BYD, Çin'de otoyollardaki 3.000'inci ultra hızlı şarj istasyonunu açtı",
-      "description": "BYD, Çin'de otoyollardaki Flash Charging istasyonu sayısını 3.000'e çıkardı. Şirketin 1.500 kW gücündeki hızlı şarj teknolojisi, hedeflenenden hızlı büyüyor.",
+      "title": "BYD'den Tesla'ya meydan okuma: 3 milyon araca ücretsiz geliyor",
+      "description": "BYD, 3 milyondan fazla aracına yazılım güncellemesiyle şehir içi akıllı sürüş desteği sunmaya başladı. Tesla'nın FSD sistemine rakip olan teknoloji, ömür boyu ücretsiz kullanılabilecek.",
       "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/byd-cin-deki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti--214704",
-      "date": "27 Aralık 2026",
+      "url": "https://www.donanimhaber.com/byd-den-tesla-ya-meydan-okuma-3-milyon-araca-ucretsiz-geliyor--214732",
+      "date": "28 Aralık 2026",
       "read_time": "6 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214704/1200x675byd-cin-deki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti.jpg"
+      "tag": "TESLA GÜNDEMİ",
+      "tagBg": "bg-red-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214732/1200x675byd-den-tesla-ya-meydan-okuma-3-milyon-araca-ucretsiz-geliyor.jpg"
     }
   ],
   "news_list": [
     {
       "id": 5,
-      "title": "15 Dakikada Şarj Olup 800 Bin Km Menzil Sunan BYD T5 Tanıtıldı",
-      "description": "Shenzhen'de tanıtılan hafif ticari araç, 1.000 voltluk mimarisi ve ikinci nesil Blade bataryasıyla binek otomobil şarj istasyonlarını kullanabiliyor.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/800-bin-km-menzil-sunan-byd-t5-tanitildi-h231220.html",
-      "date": "27 Aralık 2026",
-      "read_time": "3 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/704572/704572-640xauto.jpg"
-    },
-    {
-      "id": 6,
-      "title": "Hyundai'nin uygun fiyatlı yeni elektrikli otomobili IONIQ P görüntülendi",
-      "description": "Güney Koreli otomotiv devi Hyundai, elektrikli araç ailesinin en uygun fiyatlı yeni üyesi IONIQ P'yi tanıtmaya hazırlanıyor. Resmi tanıtımına kısa bir süre kalan araç, test sürüşünde görüntülendi.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/hyundai-nin-uygun-fiyatli-yeni-elektriklisi-ioniq-p-goruntulendi--214703",
-      "date": "27 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214703/1200x675hyundai-nin-uygun-fiyatli-yeni-elektriklisi-ioniq-p-goruntulendi.jpg"
-    },
-    {
-      "id": 7,
-      "title": "A101 marketler Volta EV2 ve RA7 On-Road ATV satacak",
-      "description": "31 Aralık A101 Aktüel teknoloji ürünleri arasında Volta markasına ait EV2 elektrikli mini araç ve HiSun RA7 Guardian on-road ATV modeli yer alıyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/31-aralik-a101-aktuel-katalogunda-neler-var--214711",
-      "date": "27 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214711/1200x67531-aralik-a101-aktuel-katalogunda-neler-var.jpg"
-    },
-    {
-      "id": 8,
-      "title": "Elektrikli otomobillerin en büyük sorununu çözen motor",
-      "description": "Elektrikli otomobillerin en büyük sorunlarından birine ABD'den çözüm geldi. Mıknatıs kullanmayan yeni motor, nadir toprak elementlerine bağımlılığı azaltırken yüzde 20 daha kompakt tasarlanabiliyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor--214688",
-      "date": "26 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214688/1200x675elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor.jpg"
-    },
-    {
-      "id": 9,
-      "title": "Suzuki, 2027 yılı için neler planlıyor?",
-      "description": "Yeni Suzuki Ignis ile küçük elektrikli araç pazarına giriyor.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/820077/suzuki-2027-planlar/",
-      "date": "26 Aralık 2026",
-      "read_time": "3 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/Znljny/s3/novita-suzuki-2027.jpg"
-    },
-    {
-      "id": 10,
-      "title": "Toyota'nın ikonik minivanı Previa elektrikli olarak dönebilir",
-      "description": "Toyota'nın 1990 yılında tanıttığı ve yumurta şeklindeki sıra dışı tasarımıyla hafızalara kazınan Previa modeli geri dönebilir.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/toyota-nin-ikonik-minivani-previa-elektrikli-olarak-donebilir--214680",
-      "date": "26 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214680/1200x675toyota-nin-ikonik-minivani-previa-elektrikli-olarak-donebilir.jpg"
-    },
-    {
-      "id": 11,
-      "title": "Chery'den 1350 km menzilli dizel hibrit, Stellantis'te stok krizi | Oto Gündem",
-      "description": "Oto Gündem’in yılın son bölümünde direksiyon ısıtmasına abonelik isteyen Yuanhang Y6’yı, Stellantis’in stok sorununu ve Renault Boreal’in Latin NCAP’ten aldığı 5 yıldızın ne anlama geldiğini anlattık.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/chery-den-1350-km-menzilli-dizel-hibrit-stellantis-te-stok-krizi--214683",
-      "date": "26 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214683/1200x675chery-den-1350-km-menzilli-dizel-hibrit-stellantis-te-stok-krizi.jpg"
-    },
-    {
-      "id": 12,
-      "title": "Yeni Toyota RAV4 Hybrid, Türkiye’de Satışa Sunuldu: İşte Fiyatı ve Özellikleri",
-      "description": "Altıncı nesil hibrit SUV, 2.5 litrelik tam hibrit motoru ve AWD-i dört tekerlekten çekiş sistemiyle 194 beygir güç sunuyor.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/yeni-toyota-rav4-hybrid-fiyati-ozellikleri-h231248.html",
-      "date": "25 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "PAZAR & ANALİZ",
-      "tagBg": "bg-blue-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/704671/704671-640xauto.jpg"
-    }
-  ],
-  "all_articles": [
-    {
-      "id": 1,
       "title": "Togg'un ardından yeni yerli otomobil yollara çıktı: İşte ilk görüntüler",
       "description": "HABAŞ'ın yerli otomobili, Gebze sokaklarında kamuflajlı şekilde test sürüşü yaparken görüntülendi. Araç BMW, Ferrari ve Fiat gibi markalarla çalışan ünlü tasarımcı Frank Stephenson'ın imzasını taşıyor",
       "source": "DonanımHaber",
@@ -167,7 +69,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214719/1200x675togg-un-ardindan-yeni-yerli-otomobil-yollara-cikti-ilk-goruntuler.jpg"
     },
     {
-      "id": 2,
+      "id": 6,
       "title": "Ford, 2027 yılı için neler planlıyor?",
       "description": "Bronco'nun hibrit motorlarla Avrupa'ya gelmesi planlanıyor.",
       "source": "Motor1 Türkiye",
@@ -179,7 +81,7 @@
       "imageUrl": "https://cdn.motor1.com/images/mgl/lE4Be6/s3/novita-ford-2027.jpg"
     },
     {
-      "id": 3,
+      "id": 7,
       "title": "Yeni ucuz elektrikli Volkswagen ID. Up ortaya çıktı: Kamuflajsız görüntülendi",
       "description": "Volkswagen'in uygun fiyatla satışa sunmayı planladığı yeni elektrikli şehir otomobili ID. Up kameralara yakalandı. Model, markanın Avrupa pazarındaki giriş seviyesi elektrikli otomobili olacak.",
       "source": "DonanımHaber",
@@ -191,7 +93,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214718/1200x675yeni-ucuz-elektrikli-volkswagen-id-up-ortaya-cikti.jpg"
     },
     {
-      "id": 4,
+      "id": 8,
       "title": "BYD, Çin'de otoyollardaki 3.000'inci ultra hızlı şarj istasyonunu açtı",
       "description": "BYD, Çin'de otoyollardaki Flash Charging istasyonu sayısını 3.000'e çıkardı. Şirketin 1.500 kW gücündeki hızlı şarj teknolojisi, hedeflenenden hızlı büyüyor.",
       "source": "DonanımHaber",
@@ -203,7 +105,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214704/1200x675byd-cin-deki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti.jpg"
     },
     {
-      "id": 5,
+      "id": 9,
       "title": "15 Dakikada Şarj Olup 800 Bin Km Menzil Sunan BYD T5 Tanıtıldı",
       "description": "Shenzhen'de tanıtılan hafif ticari araç, 1.000 voltluk mimarisi ve ikinci nesil Blade bataryasıyla binek otomobil şarj istasyonlarını kullanabiliyor.",
       "source": "Webtekno",
@@ -215,7 +117,7 @@
       "imageUrl": "https://imgrosetta.webtekno.com/file/704572/704572-640xauto.jpg"
     },
     {
-      "id": 6,
+      "id": 10,
       "title": "Hyundai'nin uygun fiyatlı yeni elektrikli otomobili IONIQ P görüntülendi",
       "description": "Güney Koreli otomotiv devi Hyundai, elektrikli araç ailesinin en uygun fiyatlı yeni üyesi IONIQ P'yi tanıtmaya hazırlanıyor. Resmi tanıtımına kısa bir süre kalan araç, test sürüşünde görüntülendi.",
       "source": "DonanımHaber",
@@ -227,7 +129,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214703/1200x675hyundai-nin-uygun-fiyatli-yeni-elektriklisi-ioniq-p-goruntulendi.jpg"
     },
     {
-      "id": 7,
+      "id": 11,
       "title": "A101 marketler Volta EV2 ve RA7 On-Road ATV satacak",
       "description": "31 Aralık A101 Aktüel teknoloji ürünleri arasında Volta markasına ait EV2 elektrikli mini araç ve HiSun RA7 Guardian on-road ATV modeli yer alıyor.",
       "source": "DonanımHaber",
@@ -239,88 +141,186 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214711/1200x67531-aralik-a101-aktuel-katalogunda-neler-var.jpg"
     },
     {
-      "id": 8,
-      "title": "Elektrikli otomobillerin en büyük sorununu çözen motor",
-      "description": "Elektrikli otomobillerin en büyük sorunlarından birine ABD'den çözüm geldi. Mıknatıs kullanmayan yeni motor, nadir toprak elementlerine bağımlılığı azaltırken yüzde 20 daha kompakt tasarlanabiliyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor--214688",
-      "date": "26 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214688/1200x675elektrikli-otomobillerin-en-buyuk-sorununu-cozen-motor.jpg"
-    },
-    {
-      "id": 9,
+      "id": 12,
       "title": "Suzuki, 2027 yılı için neler planlıyor?",
       "description": "Yeni Suzuki Ignis ile küçük elektrikli araç pazarına giriyor.",
       "source": "Motor1 Türkiye",
       "url": "https://tr.motor1.com/news/820077/suzuki-2027-planlar/",
       "date": "26 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/Znljny/s3/novita-suzuki-2027.jpg"
+    }
+  ],
+  "all_articles": [
+    {
+      "id": 1,
+      "title": "İkinci elde fiyatı en çok artan ve düşen otomobiller açıklandı",
+      "description": "Türkiye'de 382 bin ikinci el otomobil satışının incelendiği araştırmada fiyatı en çok artan otomobil Tesla Model Y olurken en fazla fiyat düşüşü Skoda Superb'de görüldü.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/ikinci-elde-fiyati-en-cok-artan-ve-dusen-otomobiller-aciklandi--214758",
+      "date": "28 Aralık 2026",
       "read_time": "3 dk okuma",
+      "tag": "PAZAR & ANALİZ",
+      "tagBg": "bg-blue-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214758/1200x675ikinci-elde-fiyati-en-cok-artan-ve-dusen-otomobiller-aciklandi.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Toyota'nın efsanevi modeli geri dönüyor",
+      "description": "Toyota'nın efsanevi minivanı Previa yeniden yollara çıkabilir. GAC Toyota'nın paylaştığı tanıtım görseli, elektrikli ve hibrit motor seçenekleriyle gelecek yeni modelin ipuçlarını verdi.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/toyota-nin-ikonik-araci-geri-donuyor-h231271.html",
+      "date": "28 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/704710/704710-640xauto.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Yerli elektrikli mobilite markası Karea’dan Sakarya’ya ikinci fabrika yatırımı",
+      "description": "İlk 9 ayında 500 adetlik satış rakamını aşan Karea, 2027 yılında satışlarını en az 4 katına çıkarma hedefini Sakarya’da gerçekleştirdiği ikinci fabrika yatırımıyla destekleyecek.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/yerli-mobilite-markasi-karea-dan-ikinci-fabrika-yatirimi--214735",
+      "date": "28 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214735/1200x675yerli-mobilite-markasi-karea-dan-ikinci-fabrika-yatirimi.jpg"
+    },
+    {
+      "id": 4,
+      "title": "BYD'den Tesla'ya meydan okuma: 3 milyon araca ücretsiz geliyor",
+      "description": "BYD, 3 milyondan fazla aracına yazılım güncellemesiyle şehir içi akıllı sürüş desteği sunmaya başladı. Tesla'nın FSD sistemine rakip olan teknoloji, ömür boyu ücretsiz kullanılabilecek.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/byd-den-tesla-ya-meydan-okuma-3-milyon-araca-ucretsiz-geliyor--214732",
+      "date": "28 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "TESLA GÜNDEMİ",
+      "tagBg": "bg-red-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214732/1200x675byd-den-tesla-ya-meydan-okuma-3-milyon-araca-ucretsiz-geliyor.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Togg'un ardından yeni yerli otomobil yollara çıktı: İşte ilk görüntüler",
+      "description": "HABAŞ'ın yerli otomobili, Gebze sokaklarında kamuflajlı şekilde test sürüşü yaparken görüntülendi. Araç BMW, Ferrari ve Fiat gibi markalarla çalışan ünlü tasarımcı Frank Stephenson'ın imzasını taşıyor",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/togg-un-ardindan-yeni-yerli-otomobil-yollara-cikti-ilk-goruntuler--214719",
+      "date": "27 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "TOGG & YERLİ",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214719/1200x675togg-un-ardindan-yeni-yerli-otomobil-yollara-cikti-ilk-goruntuler.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Ford, 2027 yılı için neler planlıyor?",
+      "description": "Bronco'nun hibrit motorlarla Avrupa'ya gelmesi planlanıyor.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/820102/ford-2027-planlar/",
+      "date": "27 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/lE4Be6/s3/novita-ford-2027.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Yeni ucuz elektrikli Volkswagen ID. Up ortaya çıktı: Kamuflajsız görüntülendi",
+      "description": "Volkswagen'in uygun fiyatla satışa sunmayı planladığı yeni elektrikli şehir otomobili ID. Up kameralara yakalandı. Model, markanın Avrupa pazarındaki giriş seviyesi elektrikli otomobili olacak.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/yeni-ucuz-elektrikli-volkswagen-id-up-ortaya-cikti--214718",
+      "date": "27 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214718/1200x675yeni-ucuz-elektrikli-volkswagen-id-up-ortaya-cikti.jpg"
+    },
+    {
+      "id": 8,
+      "title": "BYD, Çin'de otoyollardaki 3.000'inci ultra hızlı şarj istasyonunu açtı",
+      "description": "BYD, Çin'de otoyollardaki Flash Charging istasyonu sayısını 3.000'e çıkardı. Şirketin 1.500 kW gücündeki hızlı şarj teknolojisi, hedeflenenden hızlı büyüyor.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/byd-cin-deki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti--214704",
+      "date": "27 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214704/1200x675byd-cin-deki-3-000-inci-ultra-hizli-sarj-istasyonunu-acti.jpg"
+    },
+    {
+      "id": 9,
+      "title": "15 Dakikada Şarj Olup 800 Bin Km Menzil Sunan BYD T5 Tanıtıldı",
+      "description": "Shenzhen'de tanıtılan hafif ticari araç, 1.000 voltluk mimarisi ve ikinci nesil Blade bataryasıyla binek otomobil şarj istasyonlarını kullanabiliyor.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/800-bin-km-menzil-sunan-byd-t5-tanitildi-h231220.html",
+      "date": "27 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/704572/704572-640xauto.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Hyundai'nin uygun fiyatlı yeni elektrikli otomobili IONIQ P görüntülendi",
+      "description": "Güney Koreli otomotiv devi Hyundai, elektrikli araç ailesinin en uygun fiyatlı yeni üyesi IONIQ P'yi tanıtmaya hazırlanıyor. Resmi tanıtımına kısa bir süre kalan araç, test sürüşünde görüntülendi.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/hyundai-nin-uygun-fiyatli-yeni-elektriklisi-ioniq-p-goruntulendi--214703",
+      "date": "27 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214703/1200x675hyundai-nin-uygun-fiyatli-yeni-elektriklisi-ioniq-p-goruntulendi.jpg"
+    },
+    {
+      "id": 11,
+      "title": "A101 marketler Volta EV2 ve RA7 On-Road ATV satacak",
+      "description": "31 Aralık A101 Aktüel teknoloji ürünleri arasında Volta markasına ait EV2 elektrikli mini araç ve HiSun RA7 Guardian on-road ATV modeli yer alıyor.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/31-aralik-a101-aktuel-katalogunda-neler-var--214711",
+      "date": "27 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214711/1200x67531-aralik-a101-aktuel-katalogunda-neler-var.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Suzuki, 2027 yılı için neler planlıyor?",
+      "description": "Yeni Suzuki Ignis ile küçük elektrikli araç pazarına giriyor.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/820077/suzuki-2027-planlar/",
+      "date": "26 Aralık 2026",
+      "read_time": "6 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
       "imageUrl": "https://cdn.motor1.com/images/mgl/Znljny/s3/novita-suzuki-2027.jpg"
     },
     {
-      "id": 10,
-      "title": "Toyota'nın ikonik minivanı Previa elektrikli olarak dönebilir",
-      "description": "Toyota'nın 1990 yılında tanıttığı ve yumurta şeklindeki sıra dışı tasarımıyla hafızalara kazınan Previa modeli geri dönebilir.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/toyota-nin-ikonik-minivani-previa-elektrikli-olarak-donebilir--214680",
-      "date": "26 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214680/1200x675toyota-nin-ikonik-minivani-previa-elektrikli-olarak-donebilir.jpg"
-    },
-    {
-      "id": 11,
-      "title": "Chery'den 1350 km menzilli dizel hibrit, Stellantis'te stok krizi | Oto Gündem",
-      "description": "Oto Gündem’in yılın son bölümünde direksiyon ısıtmasına abonelik isteyen Yuanhang Y6’yı, Stellantis’in stok sorununu ve Renault Boreal’in Latin NCAP’ten aldığı 5 yıldızın ne anlama geldiğini anlattık.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/chery-den-1350-km-menzilli-dizel-hibrit-stellantis-te-stok-krizi--214683",
-      "date": "26 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214683/1200x675chery-den-1350-km-menzilli-dizel-hibrit-stellantis-te-stok-krizi.jpg"
-    },
-    {
-      "id": 12,
+      "id": 13,
       "title": "Yeni Toyota RAV4 Hybrid, Türkiye’de Satışa Sunuldu: İşte Fiyatı ve Özellikleri",
       "description": "Altıncı nesil hibrit SUV, 2.5 litrelik tam hibrit motoru ve AWD-i dört tekerlekten çekiş sistemiyle 194 beygir güç sunuyor.",
       "source": "Webtekno",
       "url": "https://www.webtekno.com/yeni-toyota-rav4-hybrid-fiyati-ozellikleri-h231248.html",
       "date": "25 Aralık 2026",
-      "read_time": "6 dk okuma",
+      "read_time": "3 dk okuma",
       "tag": "PAZAR & ANALİZ",
       "tagBg": "bg-blue-600 text-white",
       "imageUrl": "https://imgrosetta.webtekno.com/file/704671/704671-640xauto.jpg"
     },
     {
-      "id": 13,
+      "id": 14,
       "title": "Nissan, hibrit geleceği için Toyota'dan yardım alabilir!",
       "description": "Hibrit strateji, Toyota'nın desteğiyle değişebilir.",
       "source": "Motor1 Türkiye",
       "url": "https://tr.motor1.com/news/820056/toyota-nissan-hibrit-gorusmeleri/",
       "date": "25 Aralık 2026",
-      "read_time": "3 dk okuma",
+      "read_time": "4 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
       "imageUrl": "https://cdn.motor1.com/images/mgl/7Z18vP/s3/how-does-the-atkinson-hybrid-work.jpg"
-    },
-    {
-      "id": 14,
-      "title": "İşte Tesla’nın 2027'de Tanıtacağı Yeni Modeller",
-      "description": "Tesla, 2027'de Cybertruck'a veda ederken direksiyonsuz Cybercab, yenilenen Model 3 ve altı koltuklu Model Y L ile elektrikli araç gamını güncelliyor.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/tesla-2027-tanitacagi-yeni-modeller-h231241.html",
-      "date": "25 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "TESLA GÜNDEMİ",
-      "tagBg": "bg-red-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/704608/704608-640xauto.jpg"
     }
   ]
 }
