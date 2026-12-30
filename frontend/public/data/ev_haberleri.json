@@ -2,160 +2,110 @@
   "metadata": {
     "source": "8 Canlı Kaynak (ShiftDelete, Motor1, Webtekno, DonanımHaber, Otopark, LOG, Arabam)",
     "is_live": true,
-    "updated_at": "30.12.2026 12:32",
+    "updated_at": "30.12.2026 22:40",
     "total_count": 14
   },
   "hero_slides": [
     {
       "id": 1,
-      "title": "Türkiye'de şarj istasyonu sayısı 50 bini geçti: Tüketim yüzde 79,6 arttı",
-      "description": "Türkiye'de elektrikli araçların şarj tüketimi kasım ayında yıllık bazda yüzde 79,6 artarak 90 bin MWh'yi aştı. Elektrikli araç sayısı ise 520 bin 918'e ulaşarak büyümesini sürdürdü.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/turkiye-de-sarj-istasyonu-sayisi-50-bini-gecti--214839",
+      "title": "BMW elektrikli i1 ailesini 2027 Münih Otomobil Fuarı'nda tanıtabilir!",
+      "description": "Neue Klasse'nin en kompakt üyesi 2028'de gelebilir.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/820527/bmw-elektrik-i1-zaman-cizelgesi/",
       "date": "30 Aralık 2026",
       "read_time": "3 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214839/1200x675turkiye-de-sarj-istasyonu-sayisi-50-bini-gecti.jpg"
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/bgPylv/s3/bmw-serie-1-2028-il-render-di-motor1.com.jpg"
     },
     {
       "id": 2,
-      "title": "Çin, benzinli otomobilleri teşvik kapsamından çıkardı",
-      "description": "Çin, 2027 yılı otomobil teşvik programını açıkladı. Benzinli otomobiller destek kapsamından çıkarılırken elektrikli ve şarj edilebilir hibrit araçlara yönelik teşvikler genişletildi.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/cin-benzinli-otomobilleri-tesvik-kapsamindan-cikardi--214830",
+      "title": "Adults 3.Sezon Resmen Onaylandı!",
+      "description": "Dünyanın en büyük prodüksiyon şirketlerinden birisi olan ve bünyesinde tonlarca markanın yer aldığı The Walt Disney Company‘nin içeriklerini izleyiciyle buluşturduğu dijital içerik platformu Disney Plus; Disney...",
+      "source": "Donanım Arşivi",
+      "url": "https://www.donanimarsivi.com/adults-dizi-3-onaylandi/",
       "date": "30 Aralık 2026",
       "read_time": "4 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214830/1200x675cin-benzinli-otomobilleri-tesvik-kapsamindan-cikardi.jpg"
+      "imageUrl": "https://www.donanimarsivi.com/wp-content/uploads/2026/09/Adults-300x169.jpeg"
     },
     {
       "id": 3,
-      "title": "Ferrari’nin Yeni Elektrikli Hiper Otomobili Ortaya Çıktı: Tasarımı Luce’den Çok Farklı…",
-      "description": "Ferrari'ye ait yeni bir hiper otomobil tasarımı gün yüzüne çıktı.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/ferrari-yeni-elektrikli-hiper-otomobili-ortaya-cikti-h231430.html",
+      "title": "Prens 4.Sezondan Klip Paylaşıldı!",
+      "description": "Ülkemizde en çok aboneye sahip dijital içerik platformu olan ve daha önce global ile yerli rakiplerine kafa tutan Blu TV‘nin; Warner Bros. Discovery çatısı altına girerek HBO MAX Türkiye marka kimliğiyle kullan...",
+      "source": "Donanım Arşivi",
+      "url": "https://www.donanimarsivi.com/prens-4-sezondan-klip-paylasildi/",
       "date": "30 Aralık 2026",
       "read_time": "5 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/705169/705169-640xauto.jpg"
+      "imageUrl": "https://donanimarsivi.com/wp-content/uploads/2025/04/src_340x1912xprens-3-sezonuyla-geri-donuyor-yayin-tarihi-aciklandi-300x177.jpg"
     },
     {
       "id": 4,
-      "title": "Tesla'da kapı kolu krizi büyüyor: 3,7 milyon araç inceleniyor",
-      "description": "ABD'de Tesla'nın elektronik kapı kollarına yönelik başlatılan soruşturmanın kapsamı 3,7 milyon araca genişletildi. Tesla, dev bir geri çağırma operasyonuyla karşı karşıya kalabilir.",
+      "title": "30 bin dolarlık Tesla Cybercab test edildi: Ciddi kısıtlamalar var",
+      "description": "Tesla'nın otonom aracı Cybercab'i teslim alan MKBHD, sürüş deneyimini paylaştı. Otoyol yasağı, hız sınırı ve yazılım sorunlarıyla dikkat çeken araç, YouTuber'a göre henüz günlük kullanıma hazır değil.",
       "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/tesla-da-kapi-kolu-krizi-buyuyor-3-7-milyon-arac-inceleniyor--214829",
+      "url": "https://www.donanimhaber.com/direksiyonsuz-tesla-cybercab-test-edildi-ciddi-kisitlamalar-var--214854",
       "date": "30 Aralık 2026",
       "read_time": "6 dk okuma",
       "tag": "TESLA GÜNDEMİ",
       "tagBg": "bg-red-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214829/1200x675tesla-da-kapi-kolu-krizi-buyuyor-3-7-milyon-arac-inceleniyor.jpg"
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214854/1200x675direksiyonsuz-tesla-cybercab-test-edildi-ciddi-kisitlamalar-var.jpg"
     }
   ],
   "news_list": [
     {
       "id": 5,
-      "title": "BYD'den Trump'a çağrı: ABD'de otomobil üretmeye hazırız",
-      "description": "BYD, ABD'nin kapılarını açması halinde ülkede otomobil üretmeye hazır olduğunu açıkladı. Açıklama, Çinli araçları 2042'ye kadar yasaklayabilecek düzenlemenin ardından geldi.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/byd-den-trump-a-cagri-abd-de-otomobil-uretmeye-haziriz--214810",
-      "date": "29 Aralık 2026",
+      "title": "Ford Fiesta ST, 200 bg güçle geri dönebilir!",
+      "description": "Ralli dinamiklerine sahip elektrikli bir hot hatch mümkün.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/820498/fiesta-st-ev-gelebilir/",
+      "date": "30 Aralık 2026",
       "read_time": "3 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214810/1200x675byd-den-trump-a-cagri-abd-de-otomobil-uretmeye-haziriz.jpg"
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/2N9xGx/s3/ford-fiesta-st.jpg"
     },
     {
       "id": 6,
-      "title": "Çin'de 85 ton taşıyan kamyonların bataryası 6 dakikada değişiyor",
-      "description": "Çin'deki bir kömür madeninde kullanılan elektrikli ve otonom kamyonların sayısı 300'e ulaştı. Sürücü kabini bile bulunmayan kamyonların bataryaları 6 dakikadan kısa sürede değiştirilebiliyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/cin-de-85-ton-tasiyan-kamyonlarin-bataryasi-6-dakikada-degisiyor--214796",
-      "date": "29 Aralık 2026",
+      "title": "Tesla’nın Kapı Kolu Tasarımı Başına Dert Oldu: Tam 3,7 Milyon Araç İncelemeye Alındı",
+      "description": "ABD'deki güvenlik kurumu, çalışmayan kapı kollarıyla ilgili 34 şikâyet aldığını açıkladı. Bunların 29'unda kişilerin araçta mahsur kaldığı öne sürülüyor.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/tesla-kapi-kolu-tasarimi-basina-dert-oldu-h231442.html",
+      "date": "30 Aralık 2026",
       "read_time": "4 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214796/1200x675cin-de-85-ton-tasiyan-kamyonlarin-bataryasi-6-dakikada-degisiyor.jpg"
+      "tag": "TESLA GÜNDEMİ",
+      "tagBg": "bg-red-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/705188/705188-640xauto.jpg"
     },
     {
       "id": 7,
-      "title": "Renault'nun menzil uzatıcı planları netleşiyor: Üç model kapsam dışı",
-      "description": "Renault CEO'su Fabrice Cambolive, elektrikli otomobillerde menzil uzatıcı olarak kullanmayı değerlendirdikleri motorları açıkladı. Ancak üç model bu teknolojiden faydalanamayacak.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/renault-nun-menzil-uzatici-planlari-uc-model-kapsam-disi--214797",
-      "date": "29 Aralık 2026",
+      "title": "5 Dakikada Yüzde 70 Şarj: BYD’nin Rekor Kıran Yeni Spor Otomobili Tanıtıldı",
+      "description": "BYD’nin premium markası Denza, ilk kez yıl içinde gösterdiği elektrikli spor otomobili Denza Z’yi Çin’de satışa çıkardı. Nürburgring’de seri üretim elektrikli rekorunu elinde tutan model, şarj hızı ve fiyatıyla...",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/byd-denza-z-elektrikli-spor-otomobil-ozellikleri-fiyati-h231466.html",
+      "date": "30 Aralık 2026",
       "read_time": "5 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214797/1200x675renault-nun-menzil-uzatici-planlari-uc-model-kapsam-disi.jpg"
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/705235/705235-640xauto.jpg"
     },
     {
       "id": 8,
-      "title": "ROKETSAN'ın TAYFUN Blok-3 balistik füzesi envantere girdi",
-      "description": "ROKETSAN'ın geliştirdiği TAYFUN Blok-3 balistik füzesi, kabul testlerini başarıyla tamamlayarak TSK envanterine girdi. Füzenin hipersonik Blok-4 versiyonu da geliştiriliyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/roketsan-in-tayfun-blok-3-balistik-fuzesi-envantere-girdi--214803",
-      "date": "29 Aralık 2026",
+      "title": "2026'nın En Sessiz Otomobili Belli Oldu: Üstelik Elektrikli Bile Değil!",
+      "description": "Edmunds'ın 2026'da test ettiği araçlar arasında öne çıkan hibrit sedan, otoyol hızında tam elektrikli kardeşi ES 350e'den 5 desibel daha sessiz.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/2026-en-sessiz-otomobili-belli-oldu-h231457.html",
+      "date": "30 Aralık 2026",
       "read_time": "6 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214803/1200x675roketsan-in-tayfun-blok-3-balistik-fuzesi-envantere-girdi.jpg"
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/705223/705223-640xauto.jpg"
     },
     {
       "id": 9,
-      "title": "Elektrikli mi Hibrit mi Daha Mantıklı?",
-      "description": "2027 yılında otomobil seçerken hibrit mi elektrikli mi daha mantıklı bir seçim olur? Artı ve eksileriyle inceliyoruz.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/elektrikli-mi-hibrit-mi-mantikli-h230914.html",
-      "date": "29 Aralık 2026",
-      "read_time": "3 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/703816/703816-640xauto.jpg"
-    },
-    {
-      "id": 10,
-      "title": "BMW’den Uygun Fiyatlı Elektrikli Otomobil Hamlesi: İşte i1'in Çıkış Tarihi!",
-      "description": "BMW'nin 2028'de Avrupa pazarına sunmayı planladığı yeni kompakt elektrikli otomobili i1, 2027 Münih Otomobil Fuarı'nda tanıtılabilir.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/bmw-uygun-fiyatli-elektrikli-otomobil-hamlesi-h231403.html",
-      "date": "29 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/705118/705118-640xauto.jpg"
-    },
-    {
-      "id": 11,
-      "title": "Fiat, Uygun Fiyatlı Yeni Elektrikli Şehir Otomobilini Tanıtmaya Hazırlanıyor!",
-      "description": "Fiat, 8 Ocak'ta tanıtacağı yeni otomobilini şimdilik bir örtünün altında saklıyor. Ancak otomobilin silüeti, markanın uygun fiyatlı bir elektrikli modelle karşımıza çıkabileceğini düşündürüyor.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/fiat-koala-yeni-otomobil-tanitim-h231400.html",
-      "date": "29 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "PAZAR & ANALİZ",
-      "tagBg": "bg-blue-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/705109/705109-640xauto.jpg"
-    },
-    {
-      "id": 12,
-      "title": "Elektrikli Volkswagen ailesinin en küçüğü, tanıdık bir isim taşıyacak",
-      "description": "Volkswagen'ın ID. Up, \"ID. Every1\" gösteri aracının seri üretim versiyonu olacak.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/820322/volkswagen-id-up-teaser-bagaj/",
-      "date": "29 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/OoZmGo/s3/volkswagen-id.-up-teaser.jpg"
-    }
-  ],
-  "all_articles": [
-    {
-      "id": 1,
       "title": "Türkiye'de şarj istasyonu sayısı 50 bini geçti: Tüketim yüzde 79,6 arttı",
       "description": "Türkiye'de elektrikli araçların şarj tüketimi kasım ayında yıllık bazda yüzde 79,6 artarak 90 bin MWh'yi aştı. Elektrikli araç sayısı ise 520 bin 918'e ulaşarak büyümesini sürdürdü.",
       "source": "DonanımHaber",
@@ -167,7 +117,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214839/1200x675turkiye-de-sarj-istasyonu-sayisi-50-bini-gecti.jpg"
     },
     {
-      "id": 2,
+      "id": 10,
       "title": "Çin, benzinli otomobilleri teşvik kapsamından çıkardı",
       "description": "Çin, 2027 yılı otomobil teşvik programını açıkladı. Benzinli otomobiller destek kapsamından çıkarılırken elektrikli ve şarj edilebilir hibrit araçlara yönelik teşvikler genişletildi.",
       "source": "DonanımHaber",
@@ -179,7 +129,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214830/1200x675cin-benzinli-otomobilleri-tesvik-kapsamindan-cikardi.jpg"
     },
     {
-      "id": 3,
+      "id": 11,
       "title": "Ferrari’nin Yeni Elektrikli Hiper Otomobili Ortaya Çıktı: Tasarımı Luce’den Çok Farklı…",
       "description": "Ferrari'ye ait yeni bir hiper otomobil tasarımı gün yüzüne çıktı.",
       "source": "Webtekno",
@@ -191,7 +141,153 @@
       "imageUrl": "https://imgrosetta.webtekno.com/file/705169/705169-640xauto.jpg"
     },
     {
+      "id": 12,
+      "title": "Tesla'da kapı kolu krizi büyüyor: 3,7 milyon araç inceleniyor",
+      "description": "ABD'de Tesla'nın elektronik kapı kollarına yönelik başlatılan soruşturmanın kapsamı 3,7 milyon araca genişletildi. Tesla, dev bir geri çağırma operasyonuyla karşı karşıya kalabilir.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/tesla-da-kapi-kolu-krizi-buyuyor-3-7-milyon-arac-inceleniyor--214829",
+      "date": "30 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "TESLA GÜNDEMİ",
+      "tagBg": "bg-red-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214829/1200x675tesla-da-kapi-kolu-krizi-buyuyor-3-7-milyon-arac-inceleniyor.jpg"
+    }
+  ],
+  "all_articles": [
+    {
+      "id": 1,
+      "title": "BMW elektrikli i1 ailesini 2027 Münih Otomobil Fuarı'nda tanıtabilir!",
+      "description": "Neue Klasse'nin en kompakt üyesi 2028'de gelebilir.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/820527/bmw-elektrik-i1-zaman-cizelgesi/",
+      "date": "30 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/bgPylv/s3/bmw-serie-1-2028-il-render-di-motor1.com.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Adults 3.Sezon Resmen Onaylandı!",
+      "description": "Dünyanın en büyük prodüksiyon şirketlerinden birisi olan ve bünyesinde tonlarca markanın yer aldığı The Walt Disney Company‘nin içeriklerini izleyiciyle buluşturduğu dijital içerik platformu Disney Plus; Disney...",
+      "source": "Donanım Arşivi",
+      "url": "https://www.donanimarsivi.com/adults-dizi-3-onaylandi/",
+      "date": "30 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimarsivi.com/wp-content/uploads/2026/09/Adults-300x169.jpeg"
+    },
+    {
+      "id": 3,
+      "title": "Prens 4.Sezondan Klip Paylaşıldı!",
+      "description": "Ülkemizde en çok aboneye sahip dijital içerik platformu olan ve daha önce global ile yerli rakiplerine kafa tutan Blu TV‘nin; Warner Bros. Discovery çatısı altına girerek HBO MAX Türkiye marka kimliğiyle kullan...",
+      "source": "Donanım Arşivi",
+      "url": "https://www.donanimarsivi.com/prens-4-sezondan-klip-paylasildi/",
+      "date": "30 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://donanimarsivi.com/wp-content/uploads/2025/04/src_340x1912xprens-3-sezonuyla-geri-donuyor-yayin-tarihi-aciklandi-300x177.jpg"
+    },
+    {
       "id": 4,
+      "title": "30 bin dolarlık Tesla Cybercab test edildi: Ciddi kısıtlamalar var",
+      "description": "Tesla'nın otonom aracı Cybercab'i teslim alan MKBHD, sürüş deneyimini paylaştı. Otoyol yasağı, hız sınırı ve yazılım sorunlarıyla dikkat çeken araç, YouTuber'a göre henüz günlük kullanıma hazır değil.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/direksiyonsuz-tesla-cybercab-test-edildi-ciddi-kisitlamalar-var--214854",
+      "date": "30 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "TESLA GÜNDEMİ",
+      "tagBg": "bg-red-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214854/1200x675direksiyonsuz-tesla-cybercab-test-edildi-ciddi-kisitlamalar-var.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Ford Fiesta ST, 200 bg güçle geri dönebilir!",
+      "description": "Ralli dinamiklerine sahip elektrikli bir hot hatch mümkün.",
+      "source": "Motor1 Türkiye",
+      "url": "https://tr.motor1.com/news/820498/fiesta-st-ev-gelebilir/",
+      "date": "30 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://cdn.motor1.com/images/mgl/2N9xGx/s3/ford-fiesta-st.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Tesla’nın Kapı Kolu Tasarımı Başına Dert Oldu: Tam 3,7 Milyon Araç İncelemeye Alındı",
+      "description": "ABD'deki güvenlik kurumu, çalışmayan kapı kollarıyla ilgili 34 şikâyet aldığını açıkladı. Bunların 29'unda kişilerin araçta mahsur kaldığı öne sürülüyor.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/tesla-kapi-kolu-tasarimi-basina-dert-oldu-h231442.html",
+      "date": "30 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "TESLA GÜNDEMİ",
+      "tagBg": "bg-red-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/705188/705188-640xauto.jpg"
+    },
+    {
+      "id": 7,
+      "title": "5 Dakikada Yüzde 70 Şarj: BYD’nin Rekor Kıran Yeni Spor Otomobili Tanıtıldı",
+      "description": "BYD’nin premium markası Denza, ilk kez yıl içinde gösterdiği elektrikli spor otomobili Denza Z’yi Çin’de satışa çıkardı. Nürburgring’de seri üretim elektrikli rekorunu elinde tutan model, şarj hızı ve fiyatıyla...",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/byd-denza-z-elektrikli-spor-otomobil-ozellikleri-fiyati-h231466.html",
+      "date": "30 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "YENİ MODELLER",
+      "tagBg": "bg-amber-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/705235/705235-640xauto.jpg"
+    },
+    {
+      "id": 8,
+      "title": "2026'nın En Sessiz Otomobili Belli Oldu: Üstelik Elektrikli Bile Değil!",
+      "description": "Edmunds'ın 2026'da test ettiği araçlar arasında öne çıkan hibrit sedan, otoyol hızında tam elektrikli kardeşi ES 350e'den 5 desibel daha sessiz.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/2026-en-sessiz-otomobili-belli-oldu-h231457.html",
+      "date": "30 Aralık 2026",
+      "read_time": "6 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/705223/705223-640xauto.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Türkiye'de şarj istasyonu sayısı 50 bini geçti: Tüketim yüzde 79,6 arttı",
+      "description": "Türkiye'de elektrikli araçların şarj tüketimi kasım ayında yıllık bazda yüzde 79,6 artarak 90 bin MWh'yi aştı. Elektrikli araç sayısı ise 520 bin 918'e ulaşarak büyümesini sürdürdü.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/turkiye-de-sarj-istasyonu-sayisi-50-bini-gecti--214839",
+      "date": "30 Aralık 2026",
+      "read_time": "3 dk okuma",
+      "tag": "ŞARJ & BATARYA",
+      "tagBg": "bg-emerald-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214839/1200x675turkiye-de-sarj-istasyonu-sayisi-50-bini-gecti.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Çin, benzinli otomobilleri teşvik kapsamından çıkardı",
+      "description": "Çin, 2027 yılı otomobil teşvik programını açıkladı. Benzinli otomobiller destek kapsamından çıkarılırken elektrikli ve şarj edilebilir hibrit araçlara yönelik teşvikler genişletildi.",
+      "source": "DonanımHaber",
+      "url": "https://www.donanimhaber.com/cin-benzinli-otomobilleri-tesvik-kapsamindan-cikardi--214830",
+      "date": "30 Aralık 2026",
+      "read_time": "4 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214830/1200x675cin-benzinli-otomobilleri-tesvik-kapsamindan-cikardi.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Ferrari’nin Yeni Elektrikli Hiper Otomobili Ortaya Çıktı: Tasarımı Luce’den Çok Farklı…",
+      "description": "Ferrari'ye ait yeni bir hiper otomobil tasarımı gün yüzüne çıktı.",
+      "source": "Webtekno",
+      "url": "https://www.webtekno.com/ferrari-yeni-elektrikli-hiper-otomobili-ortaya-cikti-h231430.html",
+      "date": "30 Aralık 2026",
+      "read_time": "5 dk okuma",
+      "tag": "GÜNDEM",
+      "tagBg": "bg-cyan-600 text-white",
+      "imageUrl": "https://imgrosetta.webtekno.com/file/705169/705169-640xauto.jpg"
+    },
+    {
+      "id": 12,
       "title": "Tesla'da kapı kolu krizi büyüyor: 3,7 milyon araç inceleniyor",
       "description": "ABD'de Tesla'nın elektronik kapı kollarına yönelik başlatılan soruşturmanın kapsamı 3,7 milyon araca genişletildi. Tesla, dev bir geri çağırma operasyonuyla karşı karşıya kalabilir.",
       "source": "DonanımHaber",
@@ -203,7 +299,7 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214829/1200x675tesla-da-kapi-kolu-krizi-buyuyor-3-7-milyon-arac-inceleniyor.jpg"
     },
     {
-      "id": 5,
+      "id": 13,
       "title": "BYD'den Trump'a çağrı: ABD'de otomobil üretmeye hazırız",
       "description": "BYD, ABD'nin kapılarını açması halinde ülkede otomobil üretmeye hazır olduğunu açıkladı. Açıklama, Çinli araçları 2042'ye kadar yasaklayabilecek düzenlemenin ardından geldi.",
       "source": "DonanımHaber",
@@ -215,112 +311,16 @@
       "imageUrl": "https://www.donanimhaber.com/images/images/haber/214810/1200x675byd-den-trump-a-cagri-abd-de-otomobil-uretmeye-haziriz.jpg"
     },
     {
-      "id": 6,
-      "title": "Çin'de 85 ton taşıyan kamyonların bataryası 6 dakikada değişiyor",
-      "description": "Çin'deki bir kömür madeninde kullanılan elektrikli ve otonom kamyonların sayısı 300'e ulaştı. Sürücü kabini bile bulunmayan kamyonların bataryaları 6 dakikadan kısa sürede değiştirilebiliyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/cin-de-85-ton-tasiyan-kamyonlarin-bataryasi-6-dakikada-degisiyor--214796",
-      "date": "29 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214796/1200x675cin-de-85-ton-tasiyan-kamyonlarin-bataryasi-6-dakikada-degisiyor.jpg"
-    },
-    {
-      "id": 7,
-      "title": "Renault'nun menzil uzatıcı planları netleşiyor: Üç model kapsam dışı",
-      "description": "Renault CEO'su Fabrice Cambolive, elektrikli otomobillerde menzil uzatıcı olarak kullanmayı değerlendirdikleri motorları açıkladı. Ancak üç model bu teknolojiden faydalanamayacak.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/renault-nun-menzil-uzatici-planlari-uc-model-kapsam-disi--214797",
-      "date": "29 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214797/1200x675renault-nun-menzil-uzatici-planlari-uc-model-kapsam-disi.jpg"
-    },
-    {
-      "id": 8,
-      "title": "ROKETSAN'ın TAYFUN Blok-3 balistik füzesi envantere girdi",
-      "description": "ROKETSAN'ın geliştirdiği TAYFUN Blok-3 balistik füzesi, kabul testlerini başarıyla tamamlayarak TSK envanterine girdi. Füzenin hipersonik Blok-4 versiyonu da geliştiriliyor.",
-      "source": "DonanımHaber",
-      "url": "https://www.donanimhaber.com/roketsan-in-tayfun-blok-3-balistik-fuzesi-envantere-girdi--214803",
-      "date": "29 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "ŞARJ & BATARYA",
-      "tagBg": "bg-emerald-600 text-white",
-      "imageUrl": "https://www.donanimhaber.com/images/images/haber/214803/1200x675roketsan-in-tayfun-blok-3-balistik-fuzesi-envantere-girdi.jpg"
-    },
-    {
-      "id": 9,
+      "id": 14,
       "title": "Elektrikli mi Hibrit mi Daha Mantıklı?",
       "description": "2027 yılında otomobil seçerken hibrit mi elektrikli mi daha mantıklı bir seçim olur? Artı ve eksileriyle inceliyoruz.",
       "source": "Webtekno",
       "url": "https://www.webtekno.com/elektrikli-mi-hibrit-mi-mantikli-h230914.html",
       "date": "29 Aralık 2026",
-      "read_time": "3 dk okuma",
+      "read_time": "4 dk okuma",
       "tag": "GÜNDEM",
       "tagBg": "bg-cyan-600 text-white",
       "imageUrl": "https://imgrosetta.webtekno.com/file/703816/703816-640xauto.jpg"
-    },
-    {
-      "id": 10,
-      "title": "BMW’den Uygun Fiyatlı Elektrikli Otomobil Hamlesi: İşte i1'in Çıkış Tarihi!",
-      "description": "BMW'nin 2028'de Avrupa pazarına sunmayı planladığı yeni kompakt elektrikli otomobili i1, 2027 Münih Otomobil Fuarı'nda tanıtılabilir.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/bmw-uygun-fiyatli-elektrikli-otomobil-hamlesi-h231403.html",
-      "date": "29 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/705118/705118-640xauto.jpg"
-    },
-    {
-      "id": 11,
-      "title": "Fiat, Uygun Fiyatlı Yeni Elektrikli Şehir Otomobilini Tanıtmaya Hazırlanıyor!",
-      "description": "Fiat, 8 Ocak'ta tanıtacağı yeni otomobilini şimdilik bir örtünün altında saklıyor. Ancak otomobilin silüeti, markanın uygun fiyatlı bir elektrikli modelle karşımıza çıkabileceğini düşündürüyor.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/fiat-koala-yeni-otomobil-tanitim-h231400.html",
-      "date": "29 Aralık 2026",
-      "read_time": "5 dk okuma",
-      "tag": "PAZAR & ANALİZ",
-      "tagBg": "bg-blue-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/705109/705109-640xauto.jpg"
-    },
-    {
-      "id": 12,
-      "title": "Elektrikli Volkswagen ailesinin en küçüğü, tanıdık bir isim taşıyacak",
-      "description": "Volkswagen'ın ID. Up, \"ID. Every1\" gösteri aracının seri üretim versiyonu olacak.",
-      "source": "Motor1 Türkiye",
-      "url": "https://tr.motor1.com/news/820322/volkswagen-id-up-teaser-bagaj/",
-      "date": "29 Aralık 2026",
-      "read_time": "6 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://cdn.motor1.com/images/mgl/OoZmGo/s3/volkswagen-id.-up-teaser.jpg"
-    },
-    {
-      "id": 13,
-      "title": "Türkiye'deki Elektrikli Otomobil Sayısı Belli Oldu",
-      "description": "Türkiye'deki elektrikli otomobil sayısındaki yıllık artış yüzde 48 oldu.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/turkiye-deki-elektrikli-otomobil-sayisi-belli-oldu-h231382.html",
-      "date": "29 Aralık 2026",
-      "read_time": "3 dk okuma",
-      "tag": "GÜNDEM",
-      "tagBg": "bg-cyan-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/705085/705085-640xauto.jpg"
-    },
-    {
-      "id": 14,
-      "title": "Kia Sportage Baştan Aşağı Değişiyor: Yeni Neslin Çıkış Tarihi Ortaya Çıktı!",
-      "description": "Kia'nın doğrulamadığı bilgilere göre altıncı nesil SUV'de Hyundai Motor Group'un yeni nesil hibrit sistemi kullanılacak.",
-      "source": "Webtekno",
-      "url": "https://www.webtekno.com/kia-sportage-bastan-asagi-degisiyor-h231370.html",
-      "date": "29 Aralık 2026",
-      "read_time": "4 dk okuma",
-      "tag": "YENİ MODELLER",
-      "tagBg": "bg-amber-600 text-white",
-      "imageUrl": "https://imgrosetta.webtekno.com/file/705061/705061-640xauto.jpg"
     }
   ]
 }
